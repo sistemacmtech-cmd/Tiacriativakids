@@ -126,12 +126,12 @@ function esc(s){return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").
 function nomeIgreja(){return (state.igreja||"").trim()}
 function printBrand(){const igreja=nomeIgreja();return `<div class="print-brand">🌱 Tia Criativa Kids — 66 lições, uma de cada livro da Bíblia</div>`+(igreja?`<div class="print-church">${esc(igreja)}</div>`:"")}
 /*ART-START*/
-/* Gravuras para colorir: suporta imagens externas em gravuras/licao-1.jpg .. licao-66.jpg
-   com fallback automático para o SVG embutido caso a imagem externa ainda não exista. */
+/* Gravuras 2D para colorir no estilo de contorno preto uniforme sobre fundo branco:
+   carrega gravuras/licao-1.jpg .. licao-66.jpg com fallback automático para SVG 2D. */
 const GRAVURAS_DIR="gravuras";
 function gravuraUrl(n){return `${GRAVURAS_DIR}/licao-${n}.jpg`}
-const AW='fill="#fff" stroke="#111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"';
-const AN='fill="none" stroke="#111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"';
+const AW='fill="#fff" stroke="#111" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"';
+const AN='fill="none" stroke="#111" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"';
 function AG(x,y,s,inner){return `<g transform="translate(${x} ${y}) scale(${s})">${inner}</g>`}
 function aSun(x,y,s){let r="";for(let i=0;i<8;i++){const a=i*Math.PI/4;r+=`<line x1="${Math.cos(a)*62}" y1="${Math.sin(a)*62}" x2="${Math.cos(a)*88}" y2="${Math.sin(a)*88}" ${AN}/>`}
  return AG(x,y,s,r+`<circle r="52" ${AW}/><circle cx="-18" cy="-8" r="5" fill="#111"/><circle cx="18" cy="-8" r="5" fill="#111"/><path d="M-22 14 Q0 34 22 14" ${AN}/><circle cx="-32" cy="10" r="9" ${AN}/><circle cx="32" cy="10" r="9" ${AN}/>`)}
