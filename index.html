@@ -16,10 +16,10 @@ body{
   font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
   color:#1e293b;
   background-color:#fff7ed;
-  background-image:linear-gradient(rgba(255,247,237,.78),rgba(255,247,237,.84)),url("1000435908_2.webp");
+  background-image:linear-gradient(rgba(255,247,237,.45),rgba(255,247,237,.55)),url("1000435908_2.webp");
   background-size:cover;
   background-position:center;
-  background-attachment:fixed;
+  background-attachment:scroll;
   background-repeat:no-repeat;
 }
 header{background:linear-gradient(135deg,#7c3aed,#ec4899);color:#fff;padding:16px;text-align:center}
@@ -28,11 +28,11 @@ h1{margin:8px 0 2px;font-size:1.5rem}.sub{opacity:.92;font-size:.92rem}
 main{max-width:900px;margin:0 auto;padding:14px}
 button{border:0;border-radius:12px;padding:11px 14px;font-weight:700;cursor:pointer;font-size:.95rem}
 .install{background:#16a34a;color:#fff;width:100%;font-size:1.05rem;padding:14px;margin-bottom:12px}
-.card{background:rgba(255,255,255,.95);border:2px solid #fde68a;border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
-input,select{width:100%;padding:12px;border:2px solid #e2e8f0;border-radius:12px;font-size:1rem;margin-bottom:8px;background:#fff}
+.card{background:rgba(255,255,255,.88);border:2px solid #fde68a;border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+input,select{width:100%;padding:12px;border:2px solid #e2e8f0;border-radius:12px;font-size:1rem;margin-bottom:8px;background:rgba(255,255,255,.96)}
 .row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1}
 .chip{background:#ede9fe;color:#5b21b6}.chip.on{background:#7c3aed;color:#fff}
-.lesson{border:2px solid #e2e8f0;border-radius:14px;padding:12px;margin-bottom:10px;background:rgba(255,255,255,.96)}
+.lesson{border:2px solid #e2e8f0;border-radius:14px;padding:12px;margin-bottom:10px;background:rgba(255,255,255,.9)}
 .lesson h3{margin:4px 0;font-size:1.02rem}.meta{font-size:.82rem;color:#64748b}
 .tag{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:2px 9px;font-size:.75rem;font-weight:700;margin-right:4px}
 .tag.age{background:#dbeafe;color:#1e40af}
@@ -40,17 +40,17 @@ input,select{width:100%;padding:12px;border:2px solid #e2e8f0;border-radius:12px
 .detail b{color:#7c3aed}.detail p{margin:7px 0}
 .small{font-size:.85rem;color:#475569}.actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
 .actions button{padding:8px 11px;font-size:.86rem}.wa{background:#22c55e;color:#fff}.print{background:#e0e7ff}.openb{background:#7c3aed;color:#fff}
-footer{text-align:center;padding:18px;color:#64748b;font-size:.85rem}
+footer{text-align:center;padding:18px;color:#334155;font-size:.85rem;font-weight:600}
 .church-label{display:block;font-weight:800;color:#5b21b6;margin-bottom:6px}
 .privacy-wrap{text-align:center;margin:18px 0 4px}
-.privacy-link{background:none;color:#64748b;text-decoration:underline;font-size:.85rem;font-weight:600;padding:8px}
+.privacy-link{background:none;color:#334155;text-decoration:underline;font-size:.85rem;font-weight:700;padding:8px}
 .modal{display:none;position:fixed;inset:0;background:rgba(15,23,42,.55);z-index:50;padding:16px;overflow:auto}
 .modal.open{display:block}
 .modal-box{max-width:680px;margin:32px auto;background:#fff;border-radius:16px;padding:20px;line-height:1.6;box-shadow:0 18px 50px rgba(0,0,0,.3)}
 .modal-box h2{margin-top:0;color:#5b21b6}
 .modal-close{background:#7c3aed;color:#fff;width:100%;margin-top:12px}
 .artbox{border:2px solid #111;border-radius:14px;padding:10px;margin:10px 0;background:#fff}
-.artbox svg{width:100%;height:auto;display:block;background:#fff}
+.artbox svg,.artbox img{width:100%;height:auto;display:block;background:#fff;border-radius:8px}
 .artcap{text-align:center;font-weight:700;margin-top:6px}
 .artbtn{background:#fef3c7}.dlbtn{background:#dcfce7}.bothbtn{background:#ede9fe}
 #printArea{display:none}
@@ -58,7 +58,13 @@ footer{text-align:center;padding:18px;color:#64748b;font-size:.85rem}
 @page{size:A4 portrait;margin:12mm}
 @media print{body{background:#fff!important}header,main,footer,.no-print{display:none!important}#printArea{display:block!important}
 .sheet{page-break-after:always;break-after:page}.sheet:last-child{page-break-after:auto;break-after:auto}
-.sheet svg{width:100%;height:auto;display:block}
+.sheet svg,.sheet img{width:100%;height:auto;display:block}
+.sheet-page{border:3px solid #111;padding:18px;background:#fff;text-align:center}
+.sheet-header{font-family:Arial,sans-serif;font-weight:bold;margin-bottom:10px}
+.sheet-img{width:100%;max-height:660px;object-fit:contain;display:block;margin:10px auto}
+.sheet-verse{font-family:Arial,sans-serif;font-size:15pt;margin:12px 0}
+.sheet-lines{display:flex;justify-content:space-between;gap:16px;font-family:Arial,sans-serif;font-size:14pt;margin-top:16px;text-align:left}
+.sheet-footer{font-family:Arial,sans-serif;font-size:12pt;margin-top:10px}
 .lesson-sheet{font-size:12pt;line-height:1.55}.lesson-sheet h2{font-size:17pt}
 .print-brand{display:block;font-weight:800;color:#7c3aed;margin-bottom:4px}.print-church{display:block;font-weight:800;font-size:13pt;margin-bottom:8px}}
 </style></head><body>
@@ -120,9 +126,10 @@ function esc(s){return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").
 function nomeIgreja(){return (state.igreja||"").trim()}
 function printBrand(){const igreja=nomeIgreja();return `<div class="print-brand">🌱 Tia Criativa Kids — 66 lições, uma de cada livro da Bíblia</div>`+(igreja?`<div class="print-church">${esc(igreja)}</div>`:"")}
 /*ART-START*/
-/* Gravuras para colorir: arte própria em SVG, preto e branco.
-   Cada uma das 66 lições tem a sua gravura do tema do livro, com título,
-   versículo e nome da igreja na folha impressa. */
+/* Gravuras para colorir: suporta imagens externas em gravuras/licao-1.jpg .. licao-66.jpg
+   com fallback automático para o SVG embutido caso a imagem externa ainda não exista. */
+const GRAVURAS_DIR="gravuras";
+function gravuraUrl(n){return `${GRAVURAS_DIR}/licao-${n}.jpg`}
 const AW='fill="#fff" stroke="#111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"';
 const AN='fill="none" stroke="#111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"';
 function AG(x,y,s,inner){return `<g transform="translate(${x} ${y}) scale(${s})">${inner}</g>`}
@@ -294,7 +301,6 @@ function aScene(kind,x,y,s){
  };
  return (M[kind]||M.sun)();
 }
-/* 66 lições -> 66 gravuras próprias, uma por livro da Bíblia */
 const THEME_ART=[["garden", "garden"], ["seaParted", "sea"], ["altarFire", "plain"], ["cloudPillar", "desert"], ["tablets", "desert"], ["walls", "plain"], ["trumpet", "plain"], ["flower", "garden"], ["earHeart", "plain"], ["harp", "plain"], ["temple", "plain"], ["axe", "sea"], ["crownBook", "plain"], ["praying", "plain"], ["boyScroll", "plain"], ["wallBuild", "plain"], ["queen", "plain"], ["handsThanks", "plain"], ["sheepPastor", "garden"], ["lamp", "plain"], ["sun", "day"], ["hearts2", "garden"], ["angel", "night"], ["jar", "plain"], ["rainHeart", "plain"], ["eyes", "plain"], ["lions", "plain"], ["heartBandage", "plain"], ["flameHeart", "plain"], ["stopHeart", "plain"], ["mountainShield", "plain"], ["whale", "sea"], ["baby", "night"], ["shield", "plain"], ["watchTower", "night"], ["smileSun", "day"], ["templeBuild", "plain"], ["stars", "night"], ["giftHands", "plain"], ["starGifts", "night"], ["boat", "sea"], ["manger", "night"], ["doveDown", "day"], ["pentecost", "plain"], ["globe", "plain"], ["tableFriends", "plain"], ["oilJar", "plain"], ["treeFruit", "garden"], ["armor", "plain"], ["heartHug", "plain"], ["crownStar", "plain"], ["trumpetSky", "day"], ["anchor", "sea"], ["crownBoy", "plain"], ["scrollHeart", "plain"], ["houseHeart", "garden"], ["hug", "plain"], ["ladder", "day"], ["handsPeace", "plain"], ["sheepField", "garden"], ["lampBook", "night"], ["bigHeart", "plain"], ["letterHeart", "plain"], ["family", "plain"], ["guardHeart", "plain"], ["newCity", "day"]];
 function artThemeIndex(l){return l.n-1}
 function artSceneInner(l){
@@ -310,35 +316,30 @@ function artSceneInner(l){
  if(kind==="rainbow")main=aRainbow(400,250,1.32)+aBoat(400,418,.72,1);
  return `<rect width="800" height="560" fill="#fff"/>`+back+main;
 }
-function artPreviewSVG(l){
- const tema=l.titulo.split(" — ")[0];
+function fallbackSVG(l,tema){
  return `<svg viewBox="0 0 800 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gravura para colorir: ${esc(tema)}">${artSceneInner(l)}</svg>`;
 }
-function wrapText(t,max){
- const words=String(t).split(/\s+/),lines=[];let cur="";
- words.forEach(w=>{if((cur+" "+w).trim().length>max&&cur){lines.push(cur);cur=w}else cur=(cur+" "+w).trim()});
- if(cur)lines.push(cur);return lines;
-}
-function artSheetSVG(l){
+function artPreviewSVG(l){
  const tema=l.titulo.split(" — ")[0];
- const title=wrapText(tema,34).slice(0,2);
- const verse=wrapText(l.versiculo,58).slice(0,3);
- const igreja=nomeIgreja(),titleY=igreja?140:118;
- const titleSvg=title.map((t,i)=>`<text x="397" y="${titleY+i*44}" text-anchor="middle" font-family="Arial,sans-serif" font-size="40" font-weight="bold" fill="#111">${esc(t)}</text>`).join("");
- const verseY=892+(title.length-1)*8;
- const verseSvg=verse.map((t,i)=>`<text x="397" y="${verseY+i*32}" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#111">${esc(t)}</text>`).join("");
- return `<svg viewBox="0 0 794 1123" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Folha para colorir da lição ${l.n}: ${esc(tema)}">
-<rect width="794" height="1123" fill="#fff"/><rect x="28" y="28" width="738" height="1067" fill="none" stroke="#111" stroke-width="5"/>
-<text x="397" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#111">🌱 Tia Criativa Kids — Gravura para colorir</text>
-${igreja?`<text x="397" y="98" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="#111">${esc(igreja)}</text>`:""}
-${titleSvg}
-<text x="397" y="${titleY+title.length*44}" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#111">Lição ${l.n} • Livro de ${esc(l.livro)} • ${esc(l.referencia)}</text>
-<g transform="translate(47 238) scale(0.875)">${artSceneInner(l)}</g>
-${verseSvg}
-<text x="70" y="1032" font-family="Arial,sans-serif" font-size="27" fill="#111">Nome: ___________________________</text>
-<text x="520" y="1032" font-family="Arial,sans-serif" font-size="27" fill="#111">Data: ____/____/________</text>
-<text x="397" y="1076" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#111">${esc(igreja||"Tia Criativa Kids")}</text>
-</svg>`;
+ const src=gravuraUrl(l.n);
+ return `<img src="${esc(src)}" alt="Gravura para colorir: ${esc(tema)}" loading="lazy" onerror="this.outerHTML=${esc(JSON.stringify(fallbackSVG(l,tema)))}">`;
+}
+function artSheetHTML(l){
+ const tema=l.titulo.split(" — ")[0];
+ const igreja=nomeIgreja();
+ const src=gravuraUrl(l.n);
+ return `<div class="sheet sheet-page">
+  <div class="sheet-header">
+   <div>🌱 Tia Criativa Kids — Gravura para colorir</div>
+   ${igreja?`<div>${esc(igreja)}</div>`:""}
+   <div style="font-size:18pt;margin-top:6px">${esc(tema)}</div>
+   <div style="font-weight:normal;font-size:12pt;margin-top:2px">Lição ${l.n} • Livro de ${esc(l.livro)} • ${esc(l.referencia)}</div>
+  </div>
+  <img class="sheet-img" src="${esc(src)}" alt="Folha para colorir da lição ${l.n}: ${esc(tema)}" onerror="this.outerHTML=${esc(JSON.stringify(fallbackSVG(l,tema)))}">
+  <div class="sheet-verse">${esc(l.versiculo)}</div>
+  <div class="sheet-lines"><span>Nome: ___________________________</span><span>Data: ____/____/________</span></div>
+  <div class="sheet-footer">${esc(igreja||"Tia Criativa Kids")}</div>
+ </div>`;
 }
 function printHTML(html){
  const area=$("printArea");area.innerHTML=html;
@@ -347,7 +348,7 @@ function printHTML(html){
  window.addEventListener("afterprint",done);
  setTimeout(()=>window.print(),60);
 }
-window.imprimirGravura=n=>{const l=LESSONS[n-1];printHTML(`<div class="sheet">${artSheetSVG(l)}</div>`)};
+window.imprimirGravura=n=>{const l=LESSONS[n-1];printHTML(artSheetHTML(l))};
 window.imprimirLicaoGravura=n=>{const l=LESSONS[n-1];
  printHTML(`<div class="sheet lesson-sheet">${printBrand()}
  <h2>Lição ${l.n} — ${esc(l.livro)}: ${esc(l.titulo)}</h2><p><b>${esc(l.testamento)} • ${esc(l.personagem)} • ${esc(l.referencia)} • ${esc(l.idade)}</b></p>
@@ -355,16 +356,41 @@ window.imprimirLicaoGravura=n=>{const l=LESSONS[n-1];
  <p><b>Versículo para memorizar:</b> ${esc(l.versiculo)}</p><p><b>Pergunta para as crianças:</b> ${esc(l.pergunta)}</p>
  <p><b>Atividade/brincadeira:</b> ${esc(l.atividade)}</p><p><b>Desenho/lembrancinha:</b> ${esc(l.lembrancinha)}</p>
  <p><b>Louvor:</b> ${esc(l.louvor)}</p><p><b>Oração final:</b> ${esc(l.oracao)}</p>
- <p><b>Material necessário:</b> ${esc(l.material)}</p></div><div class="sheet">${artSheetSVG(l)}</div>`)};
-window.baixarGravura=n=>{const l=LESSONS[n-1],svg=artSheetSVG(l);
+ <p><b>Material necessário:</b> ${esc(l.material)}</p></div>`+artSheetHTML(l))};
+window.baixarGravura=n=>{const l=LESSONS[n-1],tema=l.titulo.split(" — ")[0];
  const baixar=(blob,nome)=>{const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=nome;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)};
+ const svgFallback=()=>{
+  const svg=`<svg viewBox="0 0 800 560" xmlns="http://www.w3.org/2000/svg">${artSceneInner(l)}</svg>`;
+  baixar(new Blob([svg],{type:"image/svg+xml"}),`tiacriativakids-licao-${l.n}-gravura.svg`);
+ };
  const img=new Image();
- img.onload=()=>{try{const c=document.createElement("canvas");c.width=1240;c.height=1754;
-  const ctx=c.getContext("2d");ctx.fillStyle="#fff";ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0,c.width,c.height);
-  c.toBlob(b=>{if(b)baixar(b,`tiacriativakids-licao-${l.n}-gravura.png`);else baixar(new Blob([svg],{type:"image/svg+xml"}),`tiacriativakids-licao-${l.n}-gravura.svg`)},"image/png");
- }catch(e){baixar(new Blob([svg],{type:"image/svg+xml"}),`tiacriativakids-licao-${l.n}-gravura.svg`)}};
- img.onerror=()=>baixar(new Blob([svg],{type:"image/svg+xml"}),`tiacriativakids-licao-${l.n}-gravura.svg`);
- img.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(svg);};
+ img.crossOrigin="anonymous";
+ img.onload=()=>{
+  try{
+   const c=document.createElement("canvas");c.width=1240;c.height=1754;
+   const ctx=c.getContext("2d");ctx.fillStyle="#fff";ctx.fillRect(0,0,c.width,c.height);
+   ctx.strokeStyle="#111";ctx.lineWidth=8;ctx.strokeRect(36,36,c.width-72,c.height-72);
+   ctx.fillStyle="#111";ctx.textAlign="center";
+   ctx.font="bold 34px Arial,sans-serif";ctx.fillText("🌱 Tia Criativa Kids — Gravura para colorir",c.width/2,100);
+   const igreja=nomeIgreja();let y=155;
+   if(igreja){ctx.font="bold 32px Arial,sans-serif";ctx.fillText(igreja,c.width/2,y);y+=48}
+   ctx.font="bold 46px Arial,sans-serif";ctx.fillText(tema,c.width/2,y);y+=44;
+   ctx.font="28px Arial,sans-serif";ctx.fillText(`Lição ${l.n} • Livro de ${l.livro} • ${l.referencia}`,c.width/2,y);
+   const ratio=Math.min((c.width-140)/img.width,1050/img.height);
+   const iw=img.width*ratio,ih=img.height*ratio;
+   ctx.drawImage(img,(c.width-iw)/2,y+28,iw,ih);
+   ctx.font="28px Arial,sans-serif";ctx.fillText(l.versiculo,c.width/2,1480);
+   ctx.textAlign="left";ctx.font="32px Arial,sans-serif";
+   ctx.fillText("Nome: ___________________________",90,1590);
+   ctx.fillText("Data: ____/____/________",760,1590);
+   ctx.textAlign="center";ctx.font="24px Arial,sans-serif";
+   ctx.fillText(igreja||"Tia Criativa Kids",c.width/2,1665);
+   c.toBlob(b=>{if(b)baixar(b,`tiacriativakids-licao-${l.n}-gravura.png`);else svgFallback()},"image/png");
+  }catch(e){svgFallback()}
+ };
+ img.onerror=svgFallback;
+ img.src=gravuraUrl(l.n);
+};
 /*ART-END*/
 function render(){const list=filtered();$("stats").textContent=LESSONS.length+" lições • 39 do Antigo Testamento + 27 do Novo Testamento • mostrando "+Math.min(limit,list.length)+" de "+list.length;
  $("list").innerHTML=list.slice(0,limit).map(l=>{
@@ -416,3 +442,4 @@ $("btnInstall").onclick=async()=>{if(window.matchMedia("(display-mode: standalon
 if("serviceWorker" in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{});
 load();render();
 </script></body></html>
+
