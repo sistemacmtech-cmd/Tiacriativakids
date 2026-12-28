@@ -1,333 +1,1473 @@
+
+```html
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#7c3aed">
-<title>Tia Criativa Kids — 66 lições, uma de cada livro da Bíblia</title>
-<meta name="description" content="Tia Criativa Kids: 66 lições, uma de cada livro da Bíblia, com gravura para imprimir, para tias e professoras da escolinha da igreja.">
-<meta name="application-name" content="Tia Criativa Kids">
-<meta name="apple-mobile-web-app-title" content="Tia Criativa Kids">
-<link rel="icon" href="icone.jpg">
-<link rel="apple-touch-icon" href="icone.jpg">
-<link rel="manifest" href="manifest.webmanifest">
-<style>
-*{box-sizing:border-box}
-body{
-  margin:0;
-  font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
-  color:#1e293b;
-  background-color:#fff7ed;
-  background-image:linear-gradient(rgba(255,247,237,.45),rgba(255,247,237,.55)),url("1000435908_2.webp");
-  background-size:cover;
-  background-position:center;
-  background-attachment:scroll;
-  background-repeat:no-repeat;
-}
-header{background:linear-gradient(135deg,#7c3aed,#ec4899);color:#fff;padding:16px;text-align:center}
-header img{width:76px;height:76px;border-radius:18px;object-fit:cover;box-shadow:0 4px 14px rgba(0,0,0,.3)}
-h1{margin:8px 0 2px;font-size:1.5rem}.sub{opacity:.92;font-size:.92rem}
-main{max-width:900px;margin:0 auto;padding:14px}
-button{border:0;border-radius:12px;padding:11px 14px;font-weight:700;cursor:pointer;font-size:.95rem}
-.install{background:#16a34a;color:#fff;width:100%;font-size:1.05rem;padding:14px;margin-bottom:12px}
-.card{background:rgba(255,255,255,.88);border:2px solid #fde68a;border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
-input,select{width:100%;padding:12px;border:2px solid #e2e8f0;border-radius:12px;font-size:1rem;margin-bottom:8px;background:rgba(255,255,255,.96)}
-.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1}
-.chip{background:#ede9fe;color:#5b21b6}.chip.on{background:#7c3aed;color:#fff}
-.lesson{border:2px solid #e2e8f0;border-radius:14px;padding:12px;margin-bottom:10px;background:rgba(255,255,255,.9)}
-.lesson h3{margin:4px 0;font-size:1.02rem}.meta{font-size:.82rem;color:#64748b}
-.tag{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:2px 9px;font-size:.75rem;font-weight:700;margin-right:4px}
-.tag.age{background:#dbeafe;color:#1e40af}
-.detail{display:none;margin-top:10px;line-height:1.55}.detail.open{display:block}
-.detail b{color:#7c3aed}.detail p{margin:7px 0}
-.small{font-size:.85rem;color:#475569}.actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
-.actions button{padding:8px 11px;font-size:.86rem}.wa{background:#22c55e;color:#fff}.print{background:#e0e7ff}.openb{background:#7c3aed;color:#fff}
-footer{text-align:center;padding:18px;color:#334155;font-size:.85rem;font-weight:600}
-.church-label{display:block;font-weight:800;color:#5b21b6;margin-bottom:6px}
-.privacy-wrap{text-align:center;margin:18px 0 4px}
-.privacy-link{background:none;color:#5b21b6;text-decoration:underline;font-size:.88rem;font-weight:700;padding:4px}
-.modal{display:none;position:fixed;inset:0;background:rgba(15,23,42,.65);z-index:2000;padding:16px;overflow:auto}
-.modal.open{display:block}
-.modal-box{max-width:680px;margin:24px auto;background:#fff;border-radius:16px;padding:20px;line-height:1.6;box-shadow:0 18px 50px rgba(0,0,0,.35)}
-.modal-box h2{margin-top:0;color:#5b21b6}
-.terms-scroll{max-height:52vh;overflow-y:auto;border:1px solid #e2e8f0;border-radius:12px;padding:14px;background:#f8fafc;margin-bottom:12px}
-.modal-close{background:#7c3aed;color:#fff;width:100%;margin-top:8px}
-.artbox{border:2px solid #111;border-radius:14px;padding:10px;margin:10px 0;background:#fff}
-.artbox svg,.artbox img{width:100%;height:auto;display:block;background:#fff;border-radius:8px}
-.artcap{text-align:center;font-weight:700;margin-top:6px}
-.artbtn{background:#fef3c7}.dlbtn{background:#dcfce7}.bothbtn{background:#ede9fe}
-#printArea{display:none}
-.print-brand{display:none}
-/* BLOQUEIO POR CADASTRO + TERMOS + CÓDIGO AUTOMÁTICO */
-#authGate{position:fixed;inset:0;z-index:999;background:linear-gradient(135deg,#4c1d95,#9d174d);display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto}
-#authGate.unlocked{display:none}
-.auth-box{width:100%;max-width:460px;background:#fff;border-radius:20px;padding:22px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
-.auth-box h2{margin:0 0 6px;color:#5b21b6;font-size:1.35rem}
-.auth-tabs{display:flex;gap:8px;margin-bottom:10px}
-.auth-tab{flex:1;background:#ede9fe;color:#5b21b6}
-.auth-tab.on{background:#7c3aed;color:#fff}
-.auth-terms{display:flex;gap:10px;align-items:flex-start;font-size:.9rem;color:#1e293b;margin:10px 0;padding:10px;border:2px solid #e2e8f0;border-radius:12px;background:#f8fafc;cursor:pointer}
-.auth-terms input{width:20px;height:20px;margin:2px 0 0;flex:0 0 auto;cursor:pointer}
-.otp-panel{display:none;margin-top:12px;padding:14px;border:2px solid #ddd6fe;border-radius:14px;background:#faf5ff}
-.otp-panel.active{display:block}
-.auth-primary{width:100%;background:#7c3aed;color:#fff;margin-top:6px}
-.auth-secondary{width:100%;background:#e2e8f0;color:#1e293b;margin-top:8px}
-.auth-msg{margin-top:8px;font-size:.88rem;font-weight:700;color:#b91c1c;min-height:20px}
-.auth-msg.ok{color:#15803d}
-.auth-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;font-size:.85rem}
-.auth-logout{background:#fee2e2;color:#991b1b;padding:6px 10px;font-size:.82rem}
-@page{size:A4 portrait;margin:12mm}
-@media print{body{background:#fff!important}header,main,footer,.no-print,#authGate,#modalPrivacidade{display:none!important}#printArea{display:block!important}
-.sheet{page-break-after:always;break-after:page}.sheet:last-child{page-break-after:auto;break-after:auto}
-.sheet svg,.sheet img{width:100%;height:auto;display:block}
-.sheet-page{border:3px solid #111;padding:18px;background:#fff;text-align:center}
-.sheet-header{font-family:Arial,sans-serif;font-weight:bold;margin-bottom:10px}
-.sheet-img{width:100%;max-height:660px;object-fit:contain;display:block;margin:10px auto}
-.sheet-verse{font-family:Arial,sans-serif;font-size:15pt;margin:12px 0}
-.sheet-lines{display:flex;justify-content:space-between;gap:16px;font-family:Arial,sans-serif;font-size:14pt;margin-top:16px;text-align:left}
-.sheet-footer{font-family:Arial,sans-serif;font-size:12pt;margin-top:10px}
-.lesson-sheet{font-size:12pt;line-height:1.55}.lesson-sheet h2{font-size:17pt}
-.print-brand{display:block;font-weight:800;color:#7c3aed;margin-bottom:4px}.print-church{display:block;font-weight:800;font-size:13pt;margin-bottom:8px}}
-</style></head><body>
-<div id="authGate" aria-modal="true" role="dialog" aria-labelledby="tituloAcesso">
- <div class="auth-box">
-  <h2 id="tituloAcesso">🔐 Acesso — Tia Criativa Kids</h2>
-  <p class="small">Informe seu e-mail ou celular, leia e marque o termo. O código aparece automaticamente para liberar o app.</p>
+<html lang="pt-BR" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Fila Digital — Aeroporto Tancredo Neves (CNF)</title>
 
-  <div class="auth-tabs">
-   <button type="button" class="auth-tab on" id="tabEmail">E-mail</button>
-   <button type="button" class="auth-tab" id="tabTelefone">Telefone (SMS / WhatsApp)</button>
-  </div>
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#0f172a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Fila CNF">
+    <meta name="description" content="Gestão digital de fila de táxi para o Aeroporto Internacional Tancredo Neves (Confins - MG).">
+    <!-- Ícone para Tela de Início no iOS (Safari) -->
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='36' fill='%23f59e0b'/%3E%3Ctext x='90' y='112' font-size='64' font-family='sans-serif' font-weight='900' text-anchor='middle' fill='%23020617'%3ECNF%3C/text%3E%3C/svg%3E">
 
-  <div id="boxEmail">
-   <label class="church-label" for="cadEmail">Seu e-mail</label>
-   <input id="cadEmail" type="email" placeholder="ex.: tia@igreja.com.br" autocomplete="email">
-  </div>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
 
-  <div id="boxTelefone" style="display:none">
-   <label class="church-label" for="cadTelefone">Número com DDD</label>
-   <input id="cadTelefone" type="tel" placeholder="ex.: 31999999999" autocomplete="tel">
-   <label class="church-label" for="cadCanal">Receber código por</label>
-   <select id="cadCanal">
-    <option value="whatsapp">WhatsApp</option>
-    <option value="sms">SMS</option>
-   </select>
-  </div>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-  <label class="church-label" for="cadIgreja">Nome da igreja (opcional)</label>
-  <input id="cadIgreja" type="text" placeholder="Ex.: Igreja Batista Central">
+    <!-- Manifest Dinâmico Embutido via JavaScript -->
+    <link id="pwa-manifest" rel="manifest" href="">
 
-  <div class="auth-terms">
-   <input type="checkbox" id="aceiteTermos" disabled>
-   <label for="aceiteTermos" style="cursor:pointer;flex:1">
-    Li e aceito os <button type="button" class="privacy-link" id="abrirTermosAuth">Termos de Uso e Privacidade</button> para liberar o código.
-   </label>
-  </div>
+    <style>
+        body {
+            background-color: #020617;
+            color: #f8fafc;
+            -webkit-tap-highlight-color: transparent;
+        }
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 9999px; }
 
-  <div class="auth-msg" id="authMsg1"></div>
+        @keyframes radar-pulse {
+            0% { transform: scale(0.8); opacity: 0.9; }
+            100% { transform: scale(2.2); opacity: 0; }
+        }
+        .radar-ring {
+            animation: radar-pulse 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+        }
+        @keyframes urgent-border {
+            0%, 100% { border-color: rgba(245, 158, 11, 0.95); box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.35); }
+            50% { border-color: rgba(16, 185, 129, 0.95); box-shadow: 0 0 22px 2px rgba(245, 158, 11, 0.3); }
+        }
+        .slot-free-alert {
+            animation: urgent-border 1.6s ease-in-out infinite;
+        }
+        .tab-active {
+            background-color: #f59e0b;
+            color: #020617;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col pb-24">
 
-  <div class="otp-panel" id="otpPanel">
-   <p class="small" id="destinoResumo" style="margin:0 0 8px"></p>
-   <label class="church-label" for="codigoOtp">Digite o código de 6 dígitos</label>
-   <input id="codigoOtp" type="text" inputmode="numeric" maxlength="6" placeholder="000000">
-   <button type="button" class="auth-primary" id="btnValidarCodigo">Liberar aplicativo</button>
-   <button type="button" class="auth-secondary" id="btnReenviarCodigo">Reenviar código</button>
-   <div class="auth-msg" id="authMsg2"></div>
-  </div>
- </div>
-</div>
-<header><img src="fundo.jpg" alt="Ícone Tia Criativa Kids">
-<h1>Tia Criativa Kids</h1><div class="sub">66 lições, uma de cada livro da Bíblia, cada uma com gravura para colorir • Para tias e professoras da escolinha da igreja</div></header>
-<main>
-<button class="install no-print" id="btnInstall">📲 Baixar o app na tela do celular</button>
-<div class="card no-print">
- <div class="row"><button class="chip" id="btnDia">🌟 Lição do domingo</button></div>
- <p class="small" id="stats"></p>
-</div>
-<div class="card no-print">
- <label class="church-label" for="igreja">Nome da igreja</label>
- <input id="igreja" type="text" placeholder="Ex.: Igreja Batista Central" autocomplete="organization">
- <p class="small">O nome da igreja fica salvo neste aparelho e sai no cabeçalho da lição e da gravura impressas.</p>
- <input id="q" type="search" placeholder="Buscar por livro, palavra, tema ou personagem (ex.: Gênesis, Davi, amor)">
- <div class="row">
-  <select id="fIdade"><option value="">Todas as idades</option><option>3-5 anos</option><option>6-8 anos</option><option>9-12 anos</option></select>
-  <select id="fCat"><option value="">Todos os testamentos</option></select>
- </div>
-</div>
-<div id="list"></div>
-<button class="chip no-print" id="btnMore" style="width:100%">Mostrar mais lições</button>
-<div class="privacy-wrap no-print"><button class="privacy-link" id="btnPrivacidade" type="button">Termo de privacidade</button></div>
-</main>
-<div class="modal no-print" id="modalPrivacidade" role="dialog" aria-modal="true" aria-labelledby="tituloPrivacidade" hidden>
- <div class="modal-box">
-  <h2 id="tituloPrivacidade">Termos de Uso e Privacidade</h2>
-  <div class="terms-scroll" id="termsScroll">
-   <p>O <b>Tia Criativa Kids</b> utiliza o e-mail ou número de telefone informado apenas para o processo de cadastro e liberação de acesso do aplicativo, conforme o canal escolhido (e-mail, SMS ou WhatsApp).</p>
-   <p>O <b>nome da igreja</b>, quando preenchido, fica salvo neste aparelho para sair no cabeçalho das lições e gravuras impressas. Pode ser alterado ou apagado a qualquer momento.</p>
-   <p>Ao marcar o aceite, a usuária confirma o uso ministerial e educacional das 66 lições e gravuras, sem revenda ou redistribuição não autorizada do aplicativo.</p>
-   <p>Conteúdo de texto próprio, com histórias bíblicas recontadas em palavras simples e versículos indicados pela referência. Nenhuma letra de música protegida está incluída.</p>
-   <p><b>Autoria:</b> <b>Carla Miter</b> (<b>@Carlamitertech</b>), para ministérios.</p>
-  </div>
-  <button class="modal-close" id="btnConfirmarLeituraTermo" type="button">Li o termo e liberar o quadrinho</button>
-  <button class="auth-secondary" id="btnFecharPrivacidade" type="button">Fechar</button>
- </div>
-</div>
-<div id="printArea" aria-hidden="true"></div>
-<footer>Tia Criativa Kids — 66 lições, uma de cada livro da Bíblia</footer>
-<script>
-const LESSONS=[{"n":1,"livro":"Gênesis","testamento":"Antigo Testamento","titulo":"Deus fez tudo com amor","idade":"6-8 anos","categoria":"Antigo Testamento","personagem":"Deus Criador","referencia":"Gênesis 1.1","objetivo":"Conhecer o livro de Gênesis, entender seu tema principal e aprender a confiar no Deus Criador.","historia":"Hoje vamos conhecer o livro de Gênesis. No começo, Deus fez o céu, a terra, a luz, as plantas, os animais e as pessoas. Tudo o que Deus fez era muito bom, e Ele cuidou de Adão e Eva no jardim. Termine mostrando às crianças que este livro nos ensina a confiar no Deus Criador, e repita a frase principal com a turma.","versiculo":"Gênesis 1.1 — ideia para memorizar, em palavras simples: “Deus fez tudo com amor.”","pergunta":"O que o livro de Gênesis nos ensina sobre confiar no Deus Criador?","atividade":"Dramatização rápida: as crianças imitam com o corpo as partes da história enquanto a tia narra de novo, parando nos momentos de surpresa.","lembrancinha":"Gravura para colorir do tema de Gênesis (impressa do app), com o nome da criança escrito pela tia.","oracao":"Obrigado, Deus, pelo livro de Gênesis. Ajuda-me a confiar no Deus Criador todos os dias. Amém!","material":"Bíblia infantil ou gravuras, folhas, lápis de cor e giz de cera.","louvor":"Cante um louvor infantil que sua igreja já conhece sobre o tema (letra não incluída no app).","busca":"gênesis deus fez tudo com amor deus criador antigo testamento confiar no deus criador gênesis 1.1"},{"n":2,"livro":"Êxodo","testamento":"Antigo Testamento","titulo":"Deus abre o caminho no mar","idade":"3-5 anos","categoria":"Antigo Testamento","personagem":"Moisés e o povo de Deus","referencia":"Êxodo 14.14","objetivo":"Conhecer o livro de Êxodo, entender seu tema principal e aprender a confiar que Deus liberta e cuida.","historia":"Hoje vamos conhecer o livro de Êxodo. O povo de Deus estava preso no Egito, mas Deus chamou Moisés e libertou todos. Diante do mar Vermelho, Deus abriu um caminho seco no meio das águas. Termine mostrando às crianças que este livro nos ensina a confiar que Deus liberta e cuida, e repita a frase principal com a turma.","versiculo":"Êxodo 14.14 — ideia para memorizar, em palavras simples: “Deus cuida de mim e abre o caminho.”","pergunta":"O que o livro de Êxodo nos ensina sobre confiar que Deus liberta e cuida?","atividade":"Teatro de situações: em duplas, as crianças encenam um problema do dia a dia e resolvem praticando o valor da lição.","lembrancinha":"Gravura para colorir do tema de Êxodo (impressa do app), com o nome da criança escrito pela tia.","oracao":"Obrigado, Deus, pelo livro de Êxodo. Ajuda-me a confiar que Deus liberta e cuida todos os dias. Amém!","material":"Cartões de papel, canetinhas, adesivos e uma caixa para guardar os cartões.","louvor":"Cante um louvor infantil que sua igreja já conhece sobre o tema (letra não incluída no app).","busca":"êxodo deus abre o caminho no mar moisés e o povo de deus antigo testamento confiar que deus liberta e cuida êxodo 14.14"}];
-const KEY="tiacriativakids_igreja_v1"; let state={igreja:"",updated:0};
-let limit=30,onlyId=null;
-const $=id=>document.getElementById(id);
-function save(){state.updated=Date.now();try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}
- try{const r=indexedDB.open("tiacriativakids",1);r.onupgradeneeded=()=>r.result.createObjectStore("kv");
- r.onsuccess=()=>{const tx=r.result.transaction("kv","readwrite");tx.objectStore("kv").put(JSON.stringify(state),"igreja")}}catch(e){}
- if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();}
-function syncIgreja(){const el=$("igreja");if(el&&el.value!==(state.igreja||""))el.value=state.igreja||""}
-function load(){let local=null;try{local=JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){}
- if(local&&typeof local.igreja==="string")state=local;
- syncIgreja();}
-function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
-function filtered(){const q=norm($("q").value),idade=$("fIdade").value,cat=$("fCat").value;
- return LESSONS.filter(l=>(!onlyId||l.n===onlyId)&&(!idade||l.idade===idade)&&(!cat||l.categoria===cat)&&(!q||norm(l.busca+" "+l.titulo).includes(q)))}
-function esc(s){return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
-function nomeIgreja(){return (state.igreja||"").trim()}
-function printBrand(){const igreja=nomeIgreja();return `<div class="print-brand">🌱 Tia Criativa Kids — 66 lições, uma de cada livro da Bíblia</div>`+(igreja?`<div class="print-church">${esc(igreja)}</div>`:"")}
-const GRAVURAS={1:"licao-1.jpg",2:"licao-2.jpg"};
-function gravuraUrl(n){return GRAVURAS[n]||`licao-${n}.jpg`}
-function fallbackSVG(l,tema){return `<svg viewBox="0 0 800 560" xmlns="http://www.w3.org/2000/svg"><rect width="800" height="560" fill="#fff"/><text x="400" y="290" text-anchor="middle" font-size="36" fill="#111">${l.n}. ${esc(tema)}</text></svg>`}
-function artPreviewSVG(l){const tema=l.titulo.split(" — ")[0];return `<img src="${esc(gravuraUrl(l.n))}" alt="Gravura para colorir: ${esc(tema)}" loading="lazy" onerror="this.outerHTML=${esc(JSON.stringify(fallbackSVG(l,tema)))}">`}
-function artSheetHTML(l){const tema=l.titulo.split(" — ")[0],igreja=nomeIgreja();return `<div class="sheet sheet-page"><div class="sheet-header"><div>🌱 Tia Criativa Kids</div>${igreja?`<div>${esc(igreja)}</div>`:""}<div style="font-size:18pt;margin-top:6px">${esc(tema)}</div></div><img class="sheet-img" src="${esc(gravuraUrl(l.n))}" alt="${esc(tema)}"><div class="sheet-verse">${esc(l.versiculo)}</div></div>`}
-function printHTML(html){const area=$("printArea");area.innerHTML=html;setTimeout(()=>window.print(),60)}
-window.imprimirGravura=n=>printHTML(artSheetHTML(LESSONS[n-1]));
-window.imprimirLicaoGravura=n=>{const l=LESSONS[n-1];printHTML(`<div class="sheet lesson-sheet">${printBrand()}<h2>Lição ${l.n} — ${esc(l.livro)}: ${esc(l.titulo)}</h2><p>${esc(l.historia)}</p></div>`+artSheetHTML(l))};
-window.baixarGravura=n=>{const l=LESSONS[n-1],tema=l.titulo.split(" — ")[0];const a=document.createElement("a");a.href="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(fallbackSVG(l,tema));a.download=`licao-${l.n}.svg`;a.click()};
-function render(){const list=filtered();$("stats").textContent=LESSONS.length+" lições • mostrando "+Math.min(limit,list.length)+" de "+list.length;
- $("list").innerHTML=list.slice(0,limit).map(l=>`<article class="lesson" id="licao-${l.n}">${printBrand()}<span class="tag">Lição ${l.n}</span><span class="tag">📖 ${esc(l.livro)}</span><span class="tag age">${l.idade}</span><h3>${esc(l.titulo)}</h3><div class="meta">${esc(l.personagem)} • ${esc(l.referencia)}</div><div class="actions no-print"><button class="openb" onclick="toggle(${l.n})">Abrir lição</button><button class="wa" onclick="whats(${l.n})">WhatsApp</button><button class="artbtn" onclick="imprimirGravura(${l.n})">🖨️ Imprimir gravura</button><button class="dlbtn" onclick="baixarGravura(${l.n})">⬇️ Baixar gravura</button><button class="bothbtn" onclick="imprimirLicaoGravura(${l.n})">🖨️ Lição + gravura</button><button class="print" onclick="imprimir(${l.n})">Imprimir lição</button></div><div class="detail" id="det-${l.n}"><div class="artbox">${artPreviewSVG(l)}<div class="artcap">🎨 ${esc(l.titulo)}</div></div><p><b>Objetivo:</b> ${esc(l.objetivo)}</p><p><b>História:</b> ${esc(l.historia)}</p><p><b>Versículo:</b> ${esc(l.versiculo)}</p><p><b>Oração:</b> ${esc(l.oracao)}</p></div></article>`).join("");
- $("btnMore").style.display=list.length>limit?"block":"none";}
-window.toggle=n=>$("det-"+n).classList.toggle("open");
-window.whats=n=>{const l=LESSONS[n-1];window.open("https://wa.me/?text="+encodeURIComponent(`*Tia Criativa Kids* — ${l.livro}: ${l.titulo}`),"_blank")};
-window.imprimir=n=>{const l=LESSONS[n-1];printHTML(`<div class="sheet lesson-sheet">${printBrand()}<h2>Lição ${l.n} — ${esc(l.livro)}: ${esc(l.titulo)}</h2><p>${esc(l.historia)}</p></div>`)};
-function showOne(n){onlyId=n;$("q").value="";$("fIdade").value="";$("fCat").value="";limit=30;render();toggle(n)}
-$("btnDia").onclick=()=>showOne(1);
-$("btnMore").onclick=()=>{limit+=30;render()};
-["q","fIdade","fCat"].forEach(id=>$(id).addEventListener("input",()=>{onlyId=null;limit=30;render()}));
-$("igreja").addEventListener("input",e=>{state.igreja=e.target.value;save()});
-const modalPrivacidade=$("modalPrivacidade");
-let termoLido=false;
-function abrirTermo(){
-  modalPrivacidade.hidden=false;
-  modalPrivacidade.classList.add("open");
-  const box=$("termsScroll");
-  if(box){
-    box.scrollTop=0;
-    if(box.scrollHeight<=box.clientHeight+8)termoLido=true;
-  }
-  $("btnConfirmarLeituraTermo").focus();
-}
-function fecharPrivacidade(){
-  modalPrivacidade.classList.remove("open");
-  modalPrivacidade.hidden=true;
-}
-$("termsScroll").addEventListener("scroll",function(){
-  if(this.scrollTop+this.clientHeight>=this.scrollHeight-12)termoLido=true;
-});
-$("btnConfirmarLeituraTermo").onclick=()=>{
-  termoLido=true;
-  $("aceiteTermos").disabled=false;
-  $("aceiteTermos").checked=true;
-  fecharPrivacidade();
-  $("aceiteTermos").dispatchEvent(new Event("change"));
-};
-$("btnFecharPrivacidade").onclick=fecharPrivacidade;
-$("btnPrivacidade").onclick=abrirTermo;
-modalPrivacidade.addEventListener("click",e=>{if(e.target===modalPrivacidade)fecharPrivacidade()});
-document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!modalPrivacidade.hidden)fecharPrivacidade()});
-[...new Set(LESSONS.map(l=>l.categoria))].forEach(c=>{const o=document.createElement("option");o.textContent=c;$("fCat").appendChild(o)});
-let deferred=null;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferred=e});
-$("btnInstall").onclick=async()=>{if(deferred){deferred.prompt();await deferred.userChoice;deferred=null}};
-load();render();
+    <!-- CABEÇALHO FIXO & CONTROLES DE ÁUDIO / GPS -->
+    <header class="sticky top-0 z-30 bg-slate-900/95 backdrop-blur-md border-b border-slate-800 shadow-lg">
+        <div class="max-w-5xl mx-auto px-3 sm:px-4 py-2.5 flex flex-col gap-2">
+            <!-- Linha superior: Logo + Relógio + Botões de Som -->
+            <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5 min-w-0">
+                    <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center shadow-md shadow-amber-500/20 flex-shrink-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 sm:w-6 sm:h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 17h8M8 17a2 2 0 11-4 0 2 2 0 014 0zm8 0a2 2 0 104 0 2 2 0 00-4 0zM5 13l1.5-5.5A2 2 0 018.43 6h7.14a2 2 0 011.93 1.5L19 13M3 13h18v4H3v-4z" />
+                        </svg>
+                    </div>
+                    <div class="min-w-0">
+                        <h1 class="text-sm sm:text-lg font-extrabold tracking-tight leading-tight text-white truncate">Fila Digital CNF</h1>
+                        <div class="flex items-center gap-1.5">
+                            <span id="sync-dot" class="w-2 h-2 rounded-full bg-amber-400"></span>
+                            <span id="sync-status" class="text-[10px] sm:text-xs text-amber-300 font-semibold truncate">Conectando...</span>
+                        </div>
+                    </div>
+                </div>
 
-(function(){
-  const AUTH_KEY="tiacriativakids_auth_v1";
-  const API_SEND_CODE="";   // POST { canal, destino, igreja, aceitouEm }
-  const API_VERIFY_CODE=""; // POST { canal, destino, codigo }
-  let canalAtual="email",pendente=null,codigoDemo=null;
-  const gate=$("authGate"),chk=$("aceiteTermos"),otpPanel=$("otpPanel"),msg1=$("authMsg1"),msg2=$("authMsg2");
-  function setMsg(el,text,ok){el.textContent=text||"";el.className="auth-msg"+(ok?" ok":"")}
-  function aplicarSessao(sessao){
-    gate.classList.add("unlocked");
-    if(sessao.igreja){state.igreja=sessao.igreja;save();syncIgreja()}
-    const stats=$("stats");
-    if(stats&&!document.getElementById("authBar")){
-      const bar=document.createElement("div");
-      bar.id="authBar";bar.className="auth-bar";
-      bar.innerHTML=`<span>Conta liberada: <b>${esc(sessao.destino)}</b></span><button type="button" class="auth-logout" id="btnSairConta">Sair</button>`;
-      stats.parentNode.insertBefore(bar,stats);
-      document.getElementById("btnSairConta").onclick=()=>{localStorage.removeItem(AUTH_KEY);location.reload()};
-    }
-  }
-  function setTab(modo){
-    canalAtual=modo;
-    $("tabEmail").classList.toggle("on",modo==="email");
-    $("tabTelefone").classList.toggle("on",modo==="telefone");
-    $("boxEmail").style.display=modo==="email"?"block":"none";
-    $("boxTelefone").style.display=modo==="telefone"?"block":"none";
-    otpPanel.classList.remove("active");
-    setMsg(msg1,"");
-  }
-  function obterDestino(){
-    if(canalAtual==="email"){
-      const email=$("cadEmail").value.trim().toLowerCase();
-      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))return {erro:"Digite um e-mail válido antes de marcar o termo."};
-      return {canal:"email",destino:email};
-    }
-    const tel=$("cadTelefone").value.replace(/\D/g,"");
-    if(tel.length<10)return {erro:"Digite um número de telefone com DDD antes de marcar o termo."};
-    return {canal:$("cadCanal").value,destino:tel};
-  }
-  async function dispararCodigo(){
-    const info=obterDestino();
-    if(info.erro){chk.checked=false;otpPanel.classList.remove("active");return setMsg(msg1,info.erro)}
-    const igreja=$("cadIgreja").value.trim();
-    pendente={canal:info.canal,destino:info.destino,igreja,aceitouEm:new Date().toISOString()};
-    otpPanel.classList.add("active");
-    $("destinoResumo").textContent=`Código enviado via ${info.canal.toUpperCase()} para ${info.destino}.`;
-    setMsg(msg1,"Enviando código...",true);
-    if(API_SEND_CODE){
-      try{const r=await fetch(API_SEND_CODE,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(pendente)});if(!r.ok)throw new Error();setMsg(msg1,"Código enviado. Digite abaixo para liberar.",true)}
-      catch(e){setMsg(msg1,"Falha ao enviar o código no servidor.")}
-    }else{
-      codigoDemo=String(Math.floor(100000+Math.random()*900000));
-      setMsg(msg1,`Código automático (modo teste): ${codigoDemo}`,true);
-      setMsg(msg2,`Use o código ${codigoDemo} para abrir o app.`,true);
-    }
-    $("codigoOtp").focus();
-  }
-  $("tabEmail").onclick=()=>setTab("email");
-  $("tabTelefone").onclick=()=>setTab("telefone");
-  $("abrirTermosAuth").onclick=abrirTermo;
-  chk.addEventListener("change",()=>{
-    if(!chk.checked){otpPanel.classList.remove("active");setMsg(msg1,"");return}
-    if(!termoLido){chk.checked=false;abrirTermo();return}
-    dispararCodigo();
-  });
-  $("btnReenviarCodigo").onclick=()=>{if(chk.checked)dispararCodigo()};
-  $("btnValidarCodigo").onclick=async()=>{
-    const codigo=$("codigoOtp").value.replace(/\D/g,"");
-    if(!pendente||codigo.length!==6)return setMsg(msg2,"Digite o código de 6 dígitos.");
-    if(API_VERIFY_CODE){
-      try{const r=await fetch(API_VERIFY_CODE,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...pendente,codigo})});const d=await r.json();if(!r.ok||!d.ok)return setMsg(msg2,"Código inválido ou expirado.")}
-      catch(e){return setMsg(msg2,"Erro ao validar o código.")}
-    }else if(codigo!==codigoDemo){
-      return setMsg(msg2,"Código incorreto para o teste local.");
-    }
-    const sessao={...pendente,liberadoEm:Date.now()};
-    localStorage.setItem(AUTH_KEY,JSON.stringify(sessao));
-    aplicarSessao(sessao);
-  };
-  try{
-    const salva=JSON.parse(localStorage.getItem(AUTH_KEY)||"null");
-    if(salva&&salva.destino&&salva.aceitouEm)aplicarSessao(salva);
-  }catch(e){}
-})();
-</script></body></html>
+                <div class="flex items-center gap-1.5 flex-shrink-0">
+                    <!-- Botão Silenciar / Ativar Som -->
+                    <button id="btn-toggle-sound" onclick="toggleSound()" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-[11px] font-bold border transition bg-emerald-500/15 border-emerald-500/40 text-emerald-300">
+                        <svg id="icon-sound-on" xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                        </svg>
+                        <svg id="icon-sound-off" xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2" />
+                        </svg>
+                        <span id="sound-label" class="hidden sm:inline">Som ON</span>
+                    </button>
+                    <!-- Botão Testar Som -->
+                    <button onclick="testAlerts()" title="Testar som e vibração" class="px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-slate-800 hover:bg-slate-700 border border-slate-700 text-amber-400 active:scale-95 transition">
+                        Testar
+                    </button>
+                    <span id="live-clock" class="text-[11px] sm:text-xs font-mono font-bold text-amber-400 bg-slate-800 px-2.5 py-1.5 rounded-xl border border-slate-700">--:--:--</span>
+                </div>
+            </div>
+
+            <!-- Linha inferior: Radar GPS (Raio 3,5 km) + Botão Simular -->
+            <div class="flex items-center gap-2 bg-slate-950/90 border border-slate-700/80 rounded-xl px-3 py-1.5">
+                <div class="relative flex items-center justify-center w-5 h-5 flex-shrink-0">
+                    <span id="geo-pulse" class="absolute inset-0 rounded-full bg-slate-500/40"></span>
+                    <span id="geo-dot" class="relative w-2.5 h-2.5 rounded-full bg-slate-400"></span>
+                </div>
+                <div class="flex flex-col leading-tight min-w-0 flex-1">
+                    <div class="flex items-center gap-2">
+                        <span id="geo-status-text" class="text-[11px] font-bold uppercase tracking-wider text-slate-300 truncate">GPS Aguardando...</span>
+                        <span id="geo-distance" class="text-[11px] font-mono font-semibold text-amber-400 whitespace-nowrap">-- km</span>
+                    </div>
+                    <span class="text-[10px] text-slate-500 truncate">Raio autorizado: ≤ 3,5 km de CNF (-19.6244, -43.9719)</span>
+                </div>
+                <button id="btn-sim-geo" onclick="toggleSimulateGPS()" class="px-2 py-1 rounded-lg text-[10px] font-bold bg-slate-800 hover:bg-slate-700 text-sky-400 border border-slate-700 whitespace-nowrap transition">
+                    Simular
+                </button>
+                <button onclick="requestLocation(true)" title="Atualizar GPS" class="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 active:scale-95 text-slate-300 transition flex-shrink-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- BANNER DINÂMICO DE ALERTA DE PLATAFORMA VAZIA / 5.2 -->
+    <div id="alert-banner-container" class="max-w-5xl w-full mx-auto px-3 sm:px-4 pt-3 space-y-2 hidden"></div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="flex-1 max-w-5xl w-full mx-auto px-3 sm:px-4 pt-3.5 space-y-5">
+
+        <!-- ABA 1: OPERAÇÃO DA FILA -->
+        <section id="tab-operacao" class="space-y-5">
+
+            <!-- 1. PLATAFORMAS (T1 E T2) -->
+            <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-slate-400 flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                        Plataformas Ativas
+                    </h2>
+                    <label class="flex items-center gap-2 cursor-pointer bg-slate-900 border border-slate-700/80 px-2.5 py-1 rounded-xl select-none">
+                        <input id="toggle-auto-call" type="checkbox" onchange="toggleAutoCall(this.checked)" class="w-3.5 h-3.5 accent-amber-500 rounded">
+                        <span class="text-[11px] font-semibold text-slate-200">Auto-chamar próximo</span>
+                    </label>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div id="slot-t1" class="bg-slate-900 border border-slate-800 rounded-2xl p-4 shadow-md flex flex-col justify-between min-h-[152px] transition"></div>
+                    <div id="slot-t2" class="bg-slate-900 border border-slate-800 rounded-2xl p-4 shadow-md flex flex-col justify-between min-h-[152px] transition"></div>
+                </div>
+            </div>
+
+            <!-- 2. ENCAIXADOS (2 VAGAS FIXAS) -->
+            <div>
+                <div class="flex items-center justify-between mb-2">
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-slate-400 flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                        Encaixados (Aguardando Chamada)
+                    </h2>
+                    <span id="encaixados-count" class="text-[11px] font-bold text-amber-400 bg-amber-500/10 px-2 py-0.5 rounded-full">0 / 2 vagas</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div id="slot-enc-0" class="bg-slate-900 border border-slate-800 rounded-2xl p-4 shadow-md min-h-[132px]"></div>
+                    <div id="slot-enc-1" class="bg-slate-900 border border-slate-800 rounded-2xl p-4 shadow-md min-h-[132px]"></div>
+                </div>
+            </div>
+
+            <!-- 3. REGRA DO 5.2 (50 MINUTOS) -->
+            <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-3.5 sm:p-4">
+                <div class="flex items-center justify-between mb-3">
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-sky-400 flex items-center gap-1.5">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        Em 5.2 (Retorno em até 50 min)
+                    </h2>
+                    <span id="count-52" class="text-[11px] font-bold bg-sky-500/15 text-sky-400 px-2.5 py-0.5 rounded-full">0 ativos</span>
+                </div>
+                <div id="list-52" class="space-y-2.5"></div>
+            </div>
+
+            <!-- 4. FILA PRINCIPAL -->
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-3.5 sm:p-4 shadow-md">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3.5">
+                    <div class="flex items-center gap-2">
+                        <h2 class="text-sm font-extrabold uppercase tracking-wide text-white">Fila Principal</h2>
+                        <span id="queue-count" class="text-xs font-bold bg-slate-800 text-amber-400 px-2.5 py-0.5 rounded-full border border-slate-700">0</span>
+                    </div>
+                    <div class="flex items-center gap-2 w-full sm:w-auto">
+                        <div class="relative flex-1 sm:w-64">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                            </svg>
+                            <input id="queue-search" oninput="renderQueue()" type="text" placeholder="Buscar unidade ou motorista..." class="w-full bg-slate-950 border border-slate-700 rounded-xl pl-9 pr-3 py-2 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-amber-500">
+                        </div>
+                        <button onclick="openAddQueueModal()" class="flex-shrink-0 bg-amber-500 hover:bg-amber-400 active:scale-95 text-slate-950 font-bold text-xs sm:text-sm px-3.5 py-2 rounded-xl flex items-center gap-1.5 shadow transition">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                            </svg>
+                            <span>Entrar</span>
+                        </button>
+                    </div>
+                </div>
+                <div id="queue-list" class="space-y-2"></div>
+            </div>
+        </section>
+
+        <!-- ABA 2: BANCO DE DADOS -->
+        <section id="tab-cadastro" class="hidden space-y-4">
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                    <div>
+                        <h2 class="text-base font-bold text-white">Banco de Dados de Motoristas</h2>
+                        <p class="text-xs text-slate-400">Salvo automaticamente no dispositivo (100% offline).</p>
+                    </div>
+                    <button onclick="openDriverModal()" class="bg-emerald-600 hover:bg-emerald-500 active:scale-95 text-white font-bold text-sm px-4 py-2.5 rounded-xl flex items-center justify-center gap-2 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                        </svg>
+                        Novo Motorista
+                    </button>
+                </div>
+
+                <div class="relative mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                    </svg>
+                    <input id="driver-search" oninput="renderDriversDB()" type="text" placeholder="Filtrar por unidade, nome ou placa..." class="w-full bg-slate-950 border border-slate-700 rounded-xl pl-9 pr-3 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-emerald-500">
+                </div>
+
+                <div id="drivers-db-list" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+            </div>
+        </section>
+
+        <!-- ABA 3: HISTÓRICO -->
+        <section id="tab-historico" class="hidden space-y-4">
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4">
+                <div class="flex items-center justify-between mb-4">
+                    <div>
+                        <h2 class="text-base font-bold text-white">Histórico de Movimentações</h2>
+                        <p class="text-xs text-slate-400">Registro automático de entradas, saídas, alertas, encaixes e 5.2.</p>
+                    </div>
+                    <button onclick="clearHistoryConfirm()" class="text-xs font-semibold text-rose-400 hover:text-rose-300 bg-rose-500/10 hover:bg-rose-500/20 px-3 py-2 rounded-xl border border-rose-500/20 transition">
+                        Limpar Log
+                    </button>
+                </div>
+                <div id="history-list" class="space-y-2 max-h-[65vh] overflow-y-auto pr-1"></div>
+            </div>
+        </section>
+
+        <!-- ABA 4: INSTALAR APP (ANDROID & iOS) -->
+        <section id="tab-instalar" class="hidden space-y-4">
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-500 text-slate-950 flex items-center justify-center font-black text-lg shadow-lg shadow-amber-500/20">
+                        CNF
+                    </div>
+                    <div>
+                        <h2 class="text-base font-extrabold text-white">Instalar App no Celular</h2>
+                        <p class="text-xs text-slate-400">Acesso rápido na tela inicial para Android e iPhone (iOS).</p>
+                    </div>
+                </div>
+
+                <button id="btn-install-pwa" onclick="triggerInstallPWA()" class="w-full bg-amber-500 hover:bg-amber-400 active:scale-[0.98] text-slate-950 font-black py-3.5 rounded-2xl text-sm shadow-lg transition flex items-center justify-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                    </svg>
+                    Instalar App Agora
+                </button>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                    <div class="bg-slate-950 border border-slate-800 rounded-2xl p-4">
+                        <h3 class="text-xs font-extrabold uppercase tracking-wider text-emerald-400 mb-2">Android (Chrome)</h3>
+                        <ol class="text-xs text-slate-300 space-y-1.5 list-decimal list-inside">
+                            <li>Toque no botão <strong>Instalar App Agora</strong> acima.</li>
+                            <li>Se não abrir, toque nos <strong>3 pontinhos (⋮)</strong> do Chrome.</li>
+                            <li>Escolha <strong>Instalar aplicativo</strong> ou <strong>Adicionar à tela inicial</strong>.</li>
+                        </ol>
+                    </div>
+                    <div class="bg-slate-950 border border-slate-800 rounded-2xl p-4">
+                        <h3 class="text-xs font-extrabold uppercase tracking-wider text-sky-400 mb-2">iPhone / iOS (Safari)</h3>
+                        <ol class="text-xs text-slate-300 space-y-1.5 list-decimal list-inside">
+                            <li>Abra este link no <strong>Safari</strong>.</li>
+                            <li>Toque no ícone <strong>Compartilhar</strong> (quadrado com seta pra cima).</li>
+                            <li>Role e toque em <strong>Adicionar à Tela de Início</strong>.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABA 5: TERMOS DE USO -->
+        <section id="tab-termos" class="hidden space-y-4">
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-5 shadow-md">
+                <div class="flex items-start justify-between gap-3 border-b border-slate-800 pb-4">
+                    <div>
+                        <h2 class="text-base sm:text-lg font-extrabold text-white">Termos de Uso</h2>
+                        <p class="text-xs text-slate-400 mt-0.5">Fila Digital — Aeroporto Internacional Tancredo Neves (CNF)</p>
+                    </div>
+                    <span class="text-[10px] font-bold uppercase tracking-wider bg-amber-500/15 text-amber-400 border border-amber-500/30 px-2.5 py-1 rounded-full whitespace-nowrap">
+                        Versão 1.0
+                    </span>
+                </div>
+
+                <div class="space-y-4 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 space-y-1.5">
+                        <h3 class="text-xs font-extrabold uppercase tracking-wider text-amber-400">1. Objetivo da Plataforma</h3>
+                        <p>
+                            O aplicativo <strong>Fila Digital CNF</strong> tem como objetivo modernizar e organizar digitalmente a fila de táxis do Aeroporto Internacional Tancredo Neves (Confins - MG), substituindo o controle em papel por uma plataforma sincronizada em tempo real acessível em dispositivos Android e iOS.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 space-y-2">
+                        <h3 class="text-xs font-extrabold uppercase tracking-wider text-emerald-400">2. Regras Operacionais da Fila</h3>
+                        <ul class="list-disc list-inside space-y-1 text-slate-300">
+                            <li><strong>Plataformas Ativas (T1 e T2):</strong> O sistema controla 1 vaga no Terminal 1 e 1 vaga no Terminal 2. Quando um veículo sai, a vaga é liberada para o próximo da vez.</li>
+                            <li><strong>Encaixados:</strong> Existem 2 vagas fixas de encaixados aguardando chamada imediata para as plataformas T1 ou T2.</li>
+                            <li><strong>Regra do 5.2 (50 minutos):</strong> Unidades que realizam corrida na região do aeroporto têm até <strong>50 minutos</strong> para retornar e retomar a <strong>2ª posição</strong> da fila principal, com alertas automáticos em 10, 5 e 0 minutos.</li>
+                            <li><strong>Raio de Geolocalização:</strong> A presença operacional é validada dentro do raio autorizado de <strong>3,5 km</strong> a partir do aeroporto (-19.6244, -43.9719).</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 space-y-1.5">
+                        <h3 class="text-xs font-extrabold uppercase tracking-wider text-sky-400">3. Uso de Dados e Geolocalização</h3>
+                        <p>
+                            A localização GPS do dispositivo é utilizada <strong>exclusivamente</strong> para verificar se o motorista encontra-se dentro do raio autorizado de 3,5 km do aeroporto. As informações da fila, horários e cadastros são sincronizados em tempo real para que todos os participantes acompanhem o andamento corretamente, sem venda ou compartilhamento indevido com terceiros.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 space-y-1.5">
+                        <h3 class="text-xs font-extrabold uppercase tracking-wider text-rose-400">4. Responsabilidade dos Usuários</h3>
+                        <p>
+                            Motoristas e operadores comprometem-se a utilizar o aplicativo de forma ética, registrando apenas informações verdadeiras de entrada, saída, encaixe e acionamento do 5.2. O uso inadequado ou adulteração proposital dos dados poderá comprometer a ordem coletiva da fila e é de inteira responsabilidade do usuário.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-950 border border-amber-500/30 rounded-xl p-4 space-y-1.5">
+                        <h3 class="text-xs font-extrabold uppercase tracking-wider text-amber-400">5. Propriedade Intelectual e Autoria</h3>
+                        <p>
+                            Todos os direitos de código, layout, lógica operacional e marca do aplicativo <strong>Fila Digital CNF</strong> pertencem ao seu desenvolvedor. É proibida a reprodução, revenda ou redistribuição sem autorização prévia.
+                        </p>
+                        <p class="pt-1 text-slate-200">
+                            <strong>Autoria e Suporte Técnico:</strong>
+                            <a href="mailto:sistemacmtech@gmail.com" class="text-amber-400 hover:text-amber-300 underline font-semibold">sistemacmtech@gmail.com</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-2 border-t border-slate-800 text-[11px] text-slate-400">
+                    <span id="terms-accepted-badge" class="font-semibold text-emerald-400">Termos aceitos neste dispositivo.</span>
+                    <button onclick="switchTab('operacao')" class="bg-slate-800 hover:bg-slate-700 text-white font-bold px-4 py-2 rounded-xl transition">
+                        Voltar para Operação
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- RODAPÉ COM AUTORIA E LINK DE TERMOS -->
+        <footer class="pt-2 pb-4 text-center text-[11px] text-slate-500 space-y-1">
+            <p>
+                Fila Digital CNF • Autoria e suporte:
+                <a href="mailto:sistemacmtech@gmail.com" class="text-amber-400 hover:text-amber-300 font-semibold underline">sistemacmtech@gmail.com</a>
+            </p>
+            <p>
+                <button onclick="switchTab('termos')" class="text-slate-400 hover:text-white underline transition">
+                    Consultar Termos de Uso
+                </button>
+            </p>
+        </footer>
+    </main>
+
+    <!-- NAVEGAÇÃO INFERIOR FIXA -->
+    <nav class="fixed bottom-0 inset-x-0 z-30 bg-slate-900/95 backdrop-blur-md border-t border-slate-800">
+        <div class="max-w-5xl mx-auto px-2 py-2 grid grid-cols-5 gap-1">
+            <button id="nav-operacao" onclick="switchTab('operacao')" class="tab-active flex flex-col items-center justify-center py-2 px-1 rounded-xl transition">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mb-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 10h16M4 14h16M4 18h16" />
+                </svg>
+                <span class="text-[10px] sm:text-[11px]">Operação</span>
+            </button>
+            <button id="nav-cadastro" onclick="switchTab('cadastro')" class="text-slate-400 hover:text-white flex flex-col items-center justify-center py-2 px-1 rounded-xl transition">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mb-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+                <span class="text-[10px] sm:text-[11px]">Cadastros</span>
+            </button>
+            <button id="nav-historico" onclick="switchTab('historico')" class="text-slate-400 hover:text-white flex flex-col items-center justify-center py-2 px-1 rounded-xl transition">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mb-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span class="text-[10px] sm:text-[11px]">Histórico</span>
+            </button>
+            <button id="nav-instalar" onclick="switchTab('instalar')" class="text-slate-400 hover:text-white flex flex-col items-center justify-center py-2 px-1 rounded-xl transition">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mb-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                </svg>
+                <span class="text-[10px] sm:text-[11px]">Instalar</span>
+            </button>
+            <button id="nav-termos" onclick="switchTab('termos')" class="text-slate-400 hover:text-white flex flex-col items-center justify-center py-2 px-1 rounded-xl transition">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mb-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+                <span class="text-[10px] sm:text-[11px]">Termos</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MODAL: ACEITE DOS TERMOS DE USO (PRIMEIRO ACESSO) -->
+    <div id="modal-terms-accept" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div class="bg-slate-900 border border-amber-500/40 w-full sm:max-w-md rounded-t-3xl sm:rounded-2xl p-5 shadow-2xl space-y-4">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center font-black text-sm flex-shrink-0">
+                    CNF
+                </div>
+                <div>
+                    <h3 class="text-base font-extrabold text-white">Bem-vindo à Fila Digital CNF</h3>
+                    <p class="text-xs text-slate-400">Leia e aceite os Termos de Uso para continuar.</p>
+                </div>
+            </div>
+
+            <div class="bg-slate-950 border border-slate-800 rounded-xl p-3 text-xs text-slate-300 space-y-1.5 max-h-40 overflow-y-auto">
+                <p>Ao usar este aplicativo, você concorda com as regras operacionais de <strong>T1, T2, 2 Encaixados e retorno 5.2 em até 50 min</strong>, além do uso do GPS exclusivamente para validação do raio de <strong>3,5 km</strong> no Aeroporto Tancredo Neves.</p>
+                <p class="text-slate-400">Autoria e suporte técnico: <a href="mailto:sistemacmtech@gmail.com" class="text-amber-400 underline font-semibold">sistemacmtech@gmail.com</a></p>
+            </div>
+
+            <label class="flex items-start gap-2.5 cursor-pointer select-none">
+                <input id="chk-accept-terms" type="checkbox" onchange="onToggleTermsCheckbox(this.checked)" class="mt-0.5 w-4 h-4 accent-amber-500 rounded">
+                <span class="text-xs text-slate-200 leading-snug">
+                    Li e concordo com os <button type="button" onclick="openTermsFromModal()" class="text-amber-400 underline font-semibold">Termos de Uso</button> da Fila Digital CNF.
+                </span>
+            </label>
+
+            <button id="btn-accept-terms" onclick="acceptTerms()" disabled class="w-full bg-amber-500 hover:bg-amber-400 disabled:opacity-40 disabled:cursor-not-allowed text-slate-950 font-black py-3 rounded-xl text-sm shadow transition">
+                Concordar e Continuar
+            </button>
+        </div>
+    </div>
+
+    <!-- NOTIFICAÇÃO TOAST -->
+    <div id="toast" class="fixed top-28 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 bg-slate-800 border border-amber-500/60 text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl shadow-2xl max-w-[92vw] text-center"></div>
+
+    <!-- SCRIPT DE SINCRONIZAÇÃO EM TEMPO REAL (FIREBASE FIRESTORE) -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'fila-cnf-default';
+        let db = null;
+        let auth = null;
+        let currentUser = null;
+        let stateDocRef = null;
+        let isRemoteUpdate = false;
+
+        function setSyncBadge(online, label) {
+            const dot = document.getElementById('sync-dot');
+            const text = document.getElementById('sync-status');
+            if (!dot || !text) return;
+            if (online) {
+                dot.className = 'w-2 h-2 rounded-full bg-emerald-400 animate-pulse';
+                text.className = 'text-[10px] sm:text-xs text-emerald-400 font-bold truncate';
+                text.textContent = label || 'Ao vivo • Sincronizado';
+            } else {
+                dot.className = 'w-2 h-2 rounded-full bg-amber-400';
+                text.className = 'text-[10px] sm:text-xs text-amber-300 font-semibold truncate';
+                text.textContent = label || 'Offline (Modo local)';
+            }
+        }
+
+        window.pushStateToCloud = async function(newState) {
+            if (!currentUser || !stateDocRef || isRemoteUpdate) return;
+            try {
+                await setDoc(stateDocRef, {
+                    payload: JSON.stringify(newState),
+                    updatedAt: Date.now()
+                }, { merge: true });
+            } catch (e) {
+                console.warn('Erro ao sincronizar na nuvem:', e);
+                setSyncBadge(false, 'Offline (Reconectando...)');
+            }
+        };
+
+        async function initRealtimeSync() {
+            try {
+                if (typeof __firebase_config === 'undefined') {
+                    setSyncBadge(false, 'Modo Local');
+                    return;
+                }
+                const firebaseConfig = JSON.parse(__firebase_config);
+                const app = initializeApp(firebaseConfig);
+                auth = getAuth(app);
+                db = getFirestore(app);
+
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    await signInWithCustomToken(auth, __initial_auth_token);
+                } else {
+                    await signInAnonymously(auth);
+                }
+
+                currentUser = auth.currentUser;
+                if (!currentUser) {
+                    setSyncBadge(false, 'Sem autenticação');
+                    return;
+                }
+
+                stateDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'fila_cnf', 'estado_atual');
+
+                onSnapshot(stateDocRef, (snapshot) => {
+                    if (snapshot.exists()) {
+                        const data = snapshot.data();
+                        if (data && data.payload) {
+                            try {
+                                const parsed = JSON.parse(data.payload);
+                                if (typeof window.applyRemoteState === 'function') {
+                                    isRemoteUpdate = true;
+                                    window.applyRemoteState(parsed);
+                                    isRemoteUpdate = false;
+                                }
+                                setSyncBadge(true, 'Ao vivo • Sincronizado');
+                            } catch (err) {
+                                console.error('Erro ao ler estado remoto:', err);
+                            }
+                        }
+                    } else {
+                        // Inicializa na nuvem com o estado atual (motoristas da prancheta)
+                        if (window.getCurrentState) {
+                            window.pushStateToCloud(window.getCurrentState());
+                        }
+                        setSyncBadge(true, 'Ao vivo • Sincronizado');
+                    }
+                }, (error) => {
+                    console.warn('Erro no listener de tempo real:', error);
+                    setSyncBadge(false, 'Offline (Erro de rede)');
+                });
+            } catch (err) {
+                console.warn('Sincronização em nuvem indisponível:', err);
+                setSyncBadge(false, 'Modo Local');
+            }
+        }
+
+        window.addEventListener('load', () => {
+            setTimeout(initRealtimeSync, 150);
+        });
+    </script>
+
+    <script>
+        // ============================================================
+        // CONSTANTES E COORDENADAS DO AEROPORTO TANCREDO NEVES (CNF)
+        // ============================================================
+        const CNF_LAT = -19.6244;
+        const CNF_LNG = -43.9719;
+        const MAX_RADIUS_KM = 3.5;
+        const RULE_52_DURATION_MS = 50 * 60 * 1000; // 50 minutos
+        const STORAGE_KEY = 'fila_digital_cnf_v2';
+
+        // Motoristas pré-carregados da prancheta original
+        const DEFAULT_DRIVERS = [
+            { unit: '168', name: 'Braga', plate: '', model: '', phone: '' },
+            { unit: '059', name: 'Piu', plate: '', model: '', phone: '' },
+            { unit: '060', name: 'Nonato', plate: '', model: '', phone: '' },
+            { unit: '173', name: 'Eraldo', plate: '', model: '', phone: '' },
+            { unit: '147', name: 'Bruna', plate: '', model: '', phone: '' },
+            { unit: '097', name: 'Ademar', plate: '', model: '', phone: '' },
+            { unit: '078', name: 'Demetrios', plate: '', model: '', phone: '' },
+            { unit: '08',  name: 'Sandra', plate: '', model: '', phone: '' },
+            { unit: '045', name: 'Mauro', plate: '', model: '', phone: '' },
+            { unit: '117', name: 'Edson', plate: '', model: '', phone: '' },
+            { unit: '178', name: 'Dilson', plate: '', model: '', phone: '' },
+            { unit: '207', name: 'Jordan', plate: '', model: '', phone: '' },
+            { unit: '204', name: 'Mauricio', plate: '', model: '', phone: '' },
+            { unit: '176', name: 'Rodinei', plate: '', model: '', phone: '' },
+            { unit: '254', name: 'Rafael', plate: '', model: '', phone: '' },
+            { unit: '034', name: 'Fred', plate: '', model: '', phone: '' },
+            { unit: '261', name: 'Clenilson', plate: '', model: '', phone: '' },
+            { unit: 'Carlos', name: 'Carlos', plate: '', model: '', phone: '' }
+        ];
+
+        // ============================================================
+        // MOTOR DE ÁUDIO SINTETIZADO (WEB AUDIO API) + VIBRAÇÃO
+        // ============================================================
+        let audioCtx = null;
+        let soundEnabled = true;
+
+        function ensureAudioCtx() {
+            if (!audioCtx) {
+                const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                if (AudioContextClass) audioCtx = new AudioContextClass();
+            }
+            if (audioCtx && audioCtx.state === 'suspended') {
+                audioCtx.resume().catch(() => {});
+            }
+        }
+
+        function playTone(freq, startOffset, duration, type = 'sine', volume = 0.25) {
+            if (!soundEnabled) return;
+            try {
+                ensureAudioCtx();
+                if (!audioCtx) return;
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = type;
+                osc.frequency.setValueAtTime(freq, audioCtx.currentTime + startOffset);
+                gain.gain.setValueAtTime(0.001, audioCtx.currentTime + startOffset);
+                gain.gain.exponentialRampToValueAtTime(volume, audioCtx.currentTime + startOffset + 0.02);
+                gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + startOffset + duration);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start(audioCtx.currentTime + startOffset);
+                osc.stop(audioCtx.currentTime + startOffset + duration + 0.02);
+            } catch (e) {
+                console.warn('Áudio indisponível:', e);
+            }
+        }
+
+        function vibrateDevice(pattern) {
+            if ('vibrate' in navigator) {
+                try { navigator.vibrate(pattern); } catch (e) {}
+            }
+        }
+
+        function sendBrowserNotification(title, body) {
+            if ('Notification' in window && Notification.permission === 'granted') {
+                try {
+                    new Notification(title, { body, tag: title });
+                } catch (e) {}
+            }
+        }
+
+        // Campainha de plataforma livre (2 tons curtos agradáveis)
+        function playPlatformFreeAlert() {
+            playTone(784, 0.0, 0.16, 'triangle', 0.28);  // G5
+            playTone(1046.5, 0.2, 0.28, 'triangle', 0.30); // C6
+            vibrateDevice([180, 100, 180]);
+        }
+
+        // Aviso 5.2 (10 minutos restantes)
+        function play52WarningAlert() {
+            playTone(587.3, 0.0, 0.18, 'sine', 0.25); // D5
+            playTone(587.3, 0.24, 0.18, 'sine', 0.25);
+            vibrateDevice([150, 80, 150]);
+        }
+
+        // Alerta urgente 5.2 (5 minutos ou expirado)
+        function play52UrgentAlert() {
+            playTone(880, 0.0, 0.15, 'square', 0.18);
+            playTone(698.5, 0.18, 0.15, 'square', 0.18);
+            playTone(880, 0.36, 0.22, 'square', 0.20);
+            vibrateDevice([250, 100, 250, 100, 250]);
+        }
+
+        function toggleSound() {
+            soundEnabled = !soundEnabled;
+            state.soundEnabled = soundEnabled;
+            saveState();
+            updateSoundButtonUI();
+            if (soundEnabled) {
+                ensureAudioCtx();
+                if ('Notification' in window && Notification.permission === 'default') {
+                    Notification.requestPermission().catch(() => {});
+                }
+                playPlatformFreeAlert();
+                showToast('Alertas sonoros ATIVADOS.');
+            } else {
+                showToast('Alertas sonoros SILENCIADOS.');
+            }
+        }
+
+        function updateSoundButtonUI() {
+            const btn = document.getElementById('btn-toggle-sound');
+            const onIcon = document.getElementById('icon-sound-on');
+            const offIcon = document.getElementById('icon-sound-off');
+            const label = document.getElementById('sound-label');
+
+            if (soundEnabled) {
+                btn.className = 'flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-[11px] font-bold border transition bg-emerald-500/15 border-emerald-500/40 text-emerald-300';
+                onIcon.classList.remove('hidden');
+                offIcon.classList.add('hidden');
+                label.textContent = 'Som ON';
+            } else {
+                btn.className = 'flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-[11px] font-bold border transition bg-rose-500/15 border-rose-500/40 text-rose-300';
+                onIcon.classList.add('hidden');
+                offIcon.classList.remove('hidden');
+                label.textContent = 'Mudo';
+            }
+        }
+
+        function testAlerts() {
+            if (!soundEnabled) {
+                showToast('O som está silenciado! Ative o Som ON para testar.');
+                return;
+            }
+            ensureAudioCtx();
+            playPlatformFreeAlert();
+            showToast('Teste de alerta: som e vibração funcionando!');
+            setTimeout(() => play52WarningAlert(), 700);
+        }
+
+        // ============================================================
+        // ESTADO GLOBAL & PERSISTÊNCIA
+        // ============================================================
+        let state = loadState();
+        soundEnabled = state.soundEnabled !== false;
+        let pendingExitTerminal = null;
+        let simulatedGPS = false;
+
+        function getInitialState() {
+            const now = formatTime(new Date());
+            return {
+                soundEnabled: true,
+                autoCall: false,
+                drivers: [...DEFAULT_DRIVERS],
+                t1: { unit: '168', enteredAt: now },
+                t2: { unit: '059', enteredAt: now },
+                encaixados: [
+                    { unit: '060', enteredAt: now },
+                    { unit: '173', enteredAt: now }
+                ],
+                rule52: [], // { unit, startedAtMs, deadlineMs, alerted10, alerted5, alerted0 }
+                queue: ['147', '097', '078', '08', '045', '117', '178', '207', '204', '176', '254', '034', '261', 'Carlos'],
+                history: [
+                    { id: Date.now(), time: now, type: 'INFO', text: 'Sistema inicializado com os motoristas da prancheta original.' }
+                ]
+            };
+        }
+
+        function loadState() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (!raw) return getInitialState();
+                const parsed = JSON.parse(raw);
+                if (!parsed || !Array.isArray(parsed.drivers)) return getInitialState();
+                return parsed;
+            } catch (e) {
+                console.error('Erro ao carregar dados:', e);
+                return getInitialState();
+            }
+        }
+
+        function saveState() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+                if (typeof window.pushStateToCloud === 'function') {
+                    window.pushStateToCloud(state);
+                }
+            } catch (e) {
+                console.error('Erro ao salvar dados:', e);
+            }
+        }
+
+        window.getCurrentState = () => state;
+        window.applyRemoteState = (remoteState) => {
+            if (!remoteState || !Array.isArray(remoteState.drivers)) return;
+            state = remoteState;
+            soundEnabled = state.soundEnabled !== false;
+            const autoToggle = document.getElementById('toggle-auto-call');
+            if (autoToggle) autoToggle.checked = !!state.autoCall;
+            updateSoundButtonUI();
+            renderAll();
+        };
+
+        function toggleAutoCall(enabled) {
+            state.autoCall = !!enabled;
+            saveState();
+            showToast(state.autoCall ? 'Avanço automático ATIVADO.' : 'Avanço automático DESATIVADO.');
+        }
+
+        // ============================================================
+        // INSTALAÇÃO PWA (ANDROID & iOS)
+        // ============================================================
+        let deferredInstallPrompt = null;
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredInstallPrompt = e;
+        });
+
+        function triggerInstallPWA() {
+            const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+            if (deferredInstallPrompt) {
+                deferredInstallPrompt.prompt();
+                deferredInstallPrompt.userChoice.then(() => {
+                    deferredInstallPrompt = null;
+                });
+            } else if (isIOS) {
+                document.getElementById('modal-ios-install').classList.remove('hidden');
+            } else {
+                showToast('No Chrome/Android, toque nos 3 pontinhos (⋮) → Instalar aplicativo.');
+            }
+        }
+
+        function getDriver(unit) {
+            return state.drivers.find(d => d.unit === unit) || { unit, name: 'Desconhecido', plate: '', model: '', phone: '' };
+        }
+
+        function formatTime(date) {
+            return date.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+        }
+
+        function addLog(type, text) {
+            state.history.unshift({
+                id: Date.now() + Math.random(),
+                time: formatTime(new Date()),
+                type,
+                text
+            });
+            if (state.history.length > 200) state.history.pop();
+        }
+
+        function showToast(msg) {
+            const el = document.getElementById('toast');
+            el.textContent = msg;
+            el.classList.remove('opacity-0', '-translate-y-2');
+            el.classList.add('opacity-100', 'translate-y-0');
+            clearTimeout(el._timer);
+            el._timer = setTimeout(() => {
+                el.classList.remove('opacity-100', 'translate-y-0');
+                el.classList.add('opacity-0', '-translate-y-2');
+            }, 3000);
+        }
+
+        // ============================================================
+        // BANNER DE ALERTAS ATIVOS (PLATAFORMA VAZIA)
+        // ============================================================
+        function getNextAvailableUnit() {
+            if (state.encaixados.length > 0) {
+                return { source: 'encaixado', unit: state.encaixados[0].unit, driver: getDriver(state.encaixados[0].unit) };
+            }
+            if (state.queue.length > 0) {
+                return { source: 'queue', unit: state.queue[0], driver: getDriver(state.queue[0]) };
+            }
+            return null;
+        }
+
+        function callNextToTerminal(terminalKey) {
+            if (state[terminalKey]) {
+                showToast(`O ${terminalKey === 't1' ? 'Terminal 1' : 'Terminal 2'} já está ocupado.`);
+                return;
+            }
+            const next = getNextAvailableUnit();
+            if (!next) {
+                showToast('Não há unidades nos Encaixados ou na Fila Principal.');
+                return;
+            }
+            if (next.source === 'encaixado') {
+                state.encaixados.shift();
+            } else {
+                state.queue.shift();
+            }
+            state[terminalKey] = { unit: next.unit, enteredAt: formatTime(new Date()) };
+            const tLabel = terminalKey === 't1' ? 'Terminal 1' : 'Terminal 2';
+            addLog('ENTRADA', `${next.driver.unit} (${next.driver.name}) foi chamado para o ${tLabel}.`);
+            showToast(`${next.driver.unit} (${next.driver.name}) entrou no ${tLabel}!`);
+            saveState();
+            renderAll();
+        }
+
+        function renderAlertBanner() {
+            const container = document.getElementById('alert-banner-container');
+            const next = getNextAvailableUnit();
+            const banners = [];
+
+            ['t1', 't2'].forEach(key => {
+                if (!state[key] && next) {
+                    const tName = key === 't1' ? 'Terminal 1 (T1)' : 'Terminal 2 (T2)';
+                    const tShort = key === 't1' ? 'T1' : 'T2';
+                    banners.push(`
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 bg-amber-500/15 border border-amber-500/60 rounded-2xl px-3.5 py-2.5 shadow-lg">
+                            <div class="flex items-center gap-2.5">
+                                <span class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-ping flex-shrink-0"></span>
+                                <div class="text-xs sm:text-sm leading-tight">
+                                    <strong class="text-amber-300 uppercase tracking-wide">Vaga Livre no ${tName}!</strong>
+                                    <span class="text-slate-200 block sm:inline sm:ml-1.5">Próximo: <strong>${next.driver.unit} — ${next.driver.name}</strong></span>
+                                </div>
+                            </div>
+                            <button onclick="callNextToTerminal('${key}')" class="bg-amber-500 hover:bg-amber-400 active:scale-95 text-slate-950 font-extrabold text-xs px-3.5 py-2 rounded-xl whitespace-nowrap transition shadow">
+                                Chamar Próximo para ${tShort}
+                            </button>
+                        </div>
+                    `);
+                }
+            });
+
+            if (banners.length === 0) {
+                container.classList.add('hidden');
+                container.innerHTML = '';
+            } else {
+                container.classList.remove('hidden');
+                container.innerHTML = banners.join('');
+            }
+        }
+
+        // ============================================================
+        // PLATAFORMAS (T1 E T2)
+        // ============================================================
+        function renderPlatforms() {
+            const next = getNextAvailableUnit();
+
+            ['t1', 't2'].forEach((key, idx) => {
+                const container = document.getElementById(`slot-${key}`);
+                const label = idx === 0 ? 'TERMINAL 1' : 'TERMINAL 2';
+                const shortLabel = idx === 0 ? 'T1' : 'T2';
+                const slot = state[key];
+
+                if (!slot) {
+                    container.className = `bg-slate-900 border-2 rounded-2xl p-4 shadow-md flex flex-col justify-between min-h-[152px] transition ${next ? 'slot-free-alert' : 'border-slate-800'}`;
+                    container.innerHTML = `
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-extrabold tracking-wider text-amber-400">${label}</span>
+                            <span class="text-[10px] font-black px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/40 animate-pulse">VAGA LIVRE</span>
+                        </div>
+                        <div class="my-2 text-center">
+                            <p class="text-xs sm:text-sm text-amber-300 font-extrabold">
+                                ${next ? 'VAGA LIVRE — CHAME O PRÓXIMO!' : 'Nenhum carro aguardando'}
+                            </p>
+                            <p class="text-[11px] text-slate-400 mt-0.5">
+                                ${next ? `Próximo: ${next.driver.unit} (${next.driver.name})` : 'Adicione motoristas na fila'}
+                            </p>
+                        </div>
+                        ${next ? `
+                        <button onclick="callNextToTerminal('${key}')" class="w-full bg-amber-500 hover:bg-amber-400 active:scale-[0.98] text-slate-950 font-black py-2.5 rounded-xl text-xs sm:text-sm shadow transition">
+                            Chamar ${next.driver.unit} para ${shortLabel}
+                        </button>` : '<div></div>'}
+                    `;
+                    return;
+                }
+
+                container.className = 'bg-slate-900 border border-slate-800 rounded-2xl p-4 shadow-md flex flex-col justify-between min-h-[152px] transition';
+                const d = getDriver(slot.unit);
+                container.innerHTML = `
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs font-extrabold tracking-wider text-emerald-400">${label}</span>
+                        <span class="text-[11px] font-mono font-semibold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/20">
+                            Entrada ${slot.enteredAt}
+                        </span>
+                    </div>
+                    <div class="flex items-baseline gap-2.5 my-1.5">
+                        <span class="text-3xl font-black text-white tracking-tight">${d.unit}</span>
+                        <span class="text-lg font-bold text-slate-200 truncate">${d.name}</span>
+                    </div>
+                    ${d.model || d.plate ? `<p class="text-[11px] text-slate-400 mb-3 truncate">${d.model} ${d.plate ? '• ' + d.plate : ''}</p>` : '<div class="mb-3"></div>'}
+                    <button onclick="openExitModal('${key}')" class="w-full bg-rose-600 hover:bg-rose-500 active:scale-[0.98] text-white font-bold py-2.5 rounded-xl text-sm shadow transition flex items-center justify-center gap-1.5">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
+                        </svg>
+                        Saída / Liberar Vaga
+                    </button>
+                `;
+            });
+        }
+
+        function openExitModal(terminalKey) {
+            const slot = state[terminalKey];
+            if (!slot) return;
+            const d = getDriver(slot.unit);
+            pendingExitTerminal = terminalKey;
+            document.getElementById('exit-modal-title').textContent = `Saída do ${terminalKey === 't1' ? 'Terminal 1' : 'Terminal 2'}`;
+            document.getElementById('exit-modal-subtitle').textContent = `Unidade ${d.unit} — ${d.name}. Qual o destino?`;
+            document.getElementById('modal-exit-platform').classList.remove('hidden');
+        }
+
+        function confirmPlatformExit(action) {
+            const key = pendingExitTerminal;
+            if (!key || !state[key]) return;
+            const unit = state[key].unit;
+            const d = getDriver(unit);
+            const termLabel = key === 't1' ? 'T1' : 'T2';
+
+            state[key] = null;
+
+            if (action === 'end') {
+                state.queue.push(unit);
+                addLog('SAÍDA', `${d.unit} (${d.name}) saiu do ${termLabel} e foi remarcado p/ o Fim da Fila.`);
+                showToast(`${d.unit} no fim da fila. ${termLabel} LIVRE!`);
+            } else if (action === '52') {
+                activate52Internal(unit);
+                addLog('5.2', `${d.unit} (${d.name}) saiu do ${termLabel} e ativou 5.2 (50 min).`);
+                showToast(`${d.unit} em 5.2 (50 min). ${termLabel} LIVRE!`);
+            } else {
+                addLog('SAÍDA', `${d.unit} (${d.name}) liberou o ${termLabel} (ausente).`);
+                showToast(`Vaga do ${termLabel} liberada!`);
+            }
+
+            closeModal('modal-exit-platform');
+            pendingExitTerminal = null;
+
+            // Avanço automático: move o 1º encaixado para a plataforma e puxa o 1º da fila para os encaixados
+            const next = getNextAvailableUnit();
+            if (state.autoCall && next) {
+                if (next.source === 'encaixado') {
+                    state.encaixados.shift();
+                } else {
+                    state.queue.shift();
+                }
+                state[key] = { unit: next.unit, enteredAt: formatTime(new Date()) };
+                addLog('AUTO', `Avanço automático: ${next.driver.unit} (${next.driver.name}) entrou no ${termLabel}.`);
+
+                // Repõe a 2ª vaga de encaixado com o próximo da fila principal
+                if (state.encaixados.length < 2 && state.queue.length > 0) {
+                    const nextQueueUnit = state.queue.shift();
+                    state.encaixados.push({ unit: nextQueueUnit, enteredAt: formatTime(new Date()) });
+                    const qd = getDriver(nextQueueUnit);
+                    addLog('AUTO', `${qd.unit} (${qd.name}) subiu automaticamente para Encaixados.`);
+                }
+
+                playPlatformFreeAlert();
+                showToast(`Auto: ${next.driver.unit} entrou no ${termLabel}!`);
+                saveState();
+                renderAll();
+                return;
+            }
+
+            saveState();
+            renderAll();
+
+            // Dispara alerta sonoro e notificação de plataforma livre se houver próximo
+            if (next) {
+                playPlatformFreeAlert();
+                sendBrowserNotification(`Vaga livre no ${termLabel}!`, `Próximo da vez: ${next.driver.unit} — ${next.driver.name}`);
+            }
+        }
+
+        // ============================================================
+        // ENCAIXADOS (2 VAGAS)
+        // ============================================================
+        function renderEncaixados() {
+            document.getElementById('encaixados-count').textContent = `${state.encaixados.length} / 2 vagas`;
+
+            for (let i = 0; i < 2; i++) {
+                const container = document.getElementById(`slot-enc-${i}`);
+                const slot = state.encaixados[i];
+
+                if (!slot) {
+                    container.innerHTML = `
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xs font-bold text-slate-400">ENCAIXADO #${i + 1}</span>
+                            <span class="text-[10px] font-bold bg-slate-800 text-slate-500 px-2 py-0.5 rounded-full">LIVRE</span>
+                        </div>
+                        <p class="text-xs text-slate-500 text-center py-4">Use o botão <strong class="text-amber-400">Encaixar</strong> na fila principal</p>
+                    `;
+                    continue;
+                }
+
+                const d = getDriver(slot.unit);
+                container.innerHTML = `
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs font-extrabold text-amber-400">ENCAIXADO #${i + 1}</span>
+                        <span class="text-[10px] font-mono text-slate-400">Enc. ${slot.enteredAt}</span>
+                    </div>
+                    <div class="flex items-baseline gap-2 mb-3">
+                        <span class="text-2xl font-black text-white">${d.unit}</span>
+                        <span class="text-base font-bold text-slate-200 truncate">${d.name}</span>
+                    </div>
+                    <div class="grid grid-cols-2 gap-2">
+                        <button onclick="sendEncaixadoToTerminal(${i}, 't1')" class="bg-emerald-600/90 hover:bg-emerald-500 active:scale-95 text-white text-xs font-bold py-2 rounded-xl transition ${state.t1 ? 'opacity-45' : ''}">
+                            Enviar p/ T1
+                        </button>
+                        <button onclick="sendEncaixadoToTerminal(${i}, 't2')" class="bg-emerald-600/90 hover:bg-emerald-500 active:scale-95 text-white text-xs font-bold py-2 rounded-xl transition ${state.t2 ? 'opacity-45' : ''}">
+                            Enviar p/ T2
+                        </button>
+                    </div>
+                    <button onclick="returnEncaixadoToEnd(${i})" class="mt-2 w-full bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold py-1.5 rounded-lg transition">
+                        Retornar p/ Fim da Fila
+                    </button>
+                `;
+            }
+        }
+
+        function sendEncaixadoToTerminal(index, terminalKey) {
+            if (state[terminalKey]) {
+                showToast(`O ${terminalKey === 't1' ? 'Terminal 1' : 'Terminal 2'} já está ocupado!`);
+                return;
+            }
+            const item = state.encaixados.splice(index, 1)[0];
+            if (!item) return;
+            const d = getDriver(item.unit);
+            state[terminalKey] = { unit: item.unit, enteredAt: formatTime(new Date()) };
+            addLog('ENTRADA', `${d.unit} (${d.name}) entrou no ${terminalKey === 't1' ? 'Terminal 1' : 'Terminal 2'}.`);
+            showToast(`${d.unit} enviado para ${terminalKey === 't1' ? 'T1' : 'T2'}!`);
+            saveState();
+            renderAll();
+        }
+
+        function returnEncaixadoToEnd(index) {
+            const item = state.encaixados.splice(index, 1)[0];
+            if (!item) return;
+            const d = getDriver(item.unit);
+            state.queue.push(item.unit);
+            addLog('FILA', `${d.unit} (${d.name}) saiu dos encaixados e voltou p/ o fim da fila.`);
+            showToast(`${d.unit} voltou para o fim da fila.`);
+            saveState();
+            renderAll();
+        }
+
+        // ============================================================
+        // REGRA DO 5.2 (COM ALERTAS ÚNICOS EM 10 MIN, 5 MIN E 0 MIN)
+        // ============================================================
+        function activate52Internal(unit) {
+            state.rule52 = state.rule52.filter(x => x.unit !== unit);
+            const now = Date.now();
+            state.rule52.push({
+                unit,
+                startedAtMs: now,
+                deadlineMs: now + RULE_52_DURATION_MS,
+                alerted10: false,
+                alerted5: false,
+                alerted0: false
+            });
+        }
+
+        function activate52FromQueue(unit) {
+            state.queue = state.queue.filter(u => u !== unit);
+            activate52Internal(unit);
+            const d = getDriver(unit);
+            addLog('5.2', `${d.unit} (${d.name}) ativou 5.2 (50 min para retorno).`);
+            showToast(`${d.unit} colocado em 5.2!`);
+            saveState();
+            renderAll();
+        }
+
+        function returnFrom52AsSecond(unit) {
+            state.rule52 = state.rule52.filter(x => x.unit !== unit);
+            state.queue = state.queue.filter(u => u !== unit);
+            const insertIdx = Math.min(1, state.queue.length);
+            state.queue.splice(insertIdx, 0, unit);
+            const d = getDriver(unit);
+            addLog('RETORNO 5.2', `${d.unit} (${d.name}) retornou do 5.2 como 2º da Fila!`);
+            showToast(`${d.unit} inserido na 2ª posição da fila!`);
+            saveState();
+            renderAll();
+        }
+
+        function remove52Expired(unit) {
+            state.rule52 = state.rule52.filter(x => x.unit !== unit);
+            const d = getDriver(unit);
+            addLog('5.2', `${d.unit} (${d.name}) foi removido do 5.2 (cancelado/esgotado).`);
+            saveState();
+            renderAll();
+        }
+
+        function check52Alerts() {
+            if (state.rule52.length === 0) return;
+            const now = Date.now();
+            let changed = false;
+
+            state.rule52.forEach(item => {
+                const remainingMs = item.deadlineMs - now;
+                const d = getDriver(item.unit);
+
+                // Marco 10 minutos
+                if (remainingMs <= 10 * 60 * 1000 && remainingMs > 5 * 60 * 1000 && !item.alerted10) {
+                    item.alerted10 = true;
+                    changed = true;
+                    play52WarningAlert();
+                    showToast(`Atenção 5.2: ${d.unit} (${d.name}) tem menos de 10 minutos!`);
+                    addLog('ALERTA 5.2', `${d.unit} (${d.name}) atingiu 10 min restantes no 5.2.`);
+                    sendBrowserNotification('Alerta 5.2 (10 min)', `Unidade ${d.unit} — ${d.name} tem 10 minutos para retornar.`);
+                }
+
+                // Marco 5 minutos
+                if (remainingMs <= 5 * 60 * 1000 && remainingMs > 0 && !item.alerted5) {
+                    item.alerted5 = true;
+                    changed = true;
+                    play52UrgentAlert();
+                    showToast(`URGENTE 5.2: ${d.unit} (${d.name}) tem menos de 5 minutos!`);
+                    addLog('ALERTA 5.2', `${d.unit} (${d.name}) atingiu 5 min restantes no 5.2.`);
+                    sendBrowserNotification('URGENTE 5.2 (5 min)', `Unidade ${d.unit} — ${d.name} está prestes a expirar!`);
+                }
+
+                // Marco 0 minutos (Expirado)
+                if (remainingMs <= 0 && !item.alerted0) {
+                    item.alerted0 = true;
+                    changed = true;
+                    play52UrgentAlert();
+                    showToast(`EXPIRADO 5.2: Tempo de ${d.unit} (${d.name}) acabou!`);
+                    addLog('ALERTA 5.2', `Tempo de 5.2 EXPIRADO para ${d.unit} (${d.name}).`);
+                    sendBrowserNotification('5.2 EXPIRADO', `Unidade ${d.unit} — ${d.name} esgotou os 50 minutos.`);
+                }
+            });
+
+            if (changed) saveState();
+        }
+
+        function render52() {
+            const container = document.getElementById('list-52');
+            document.getElementById('count-52').textContent = `${state.rule52.length} ativo${state.rule52.length === 1 ? '' : 's'}`;
+
+            if (state.rule52.length === 0) {
+                container.innerHTML = `<p class="text-xs text-slate-500 text-center py-2">Nenhuma unidade em corrida 5.2 no momento.</p>`;
+                return;
+            }
+
+            const now = Date.now();
+            container.innerHTML = state.rule52.map(item => {
+                const d = getDriver(item.unit);
+                const remainingMs = item.deadlineMs - now;
+                const isExpired = remainingMs <= 0;
+                const isUrgent = !isExpired && remainingMs <= 5 * 60 * 1000;
+                const isWarning = !isExpired && !isUrgent && remainingMs <= 10 * 60 * 1000;
+
+                const absSec = Math.floor(Math.abs(remainingMs) / 1000);
+                const mins = String(Math.floor(absSec / 60)).padStart(2, '0');
+                const secs = String(absSec % 60).padStart(2, '0');
+                const timerText = isExpired ? `-${mins}:${secs}` : `${mins}:${secs}`;
+
+                let borderClass = 'border-sky-500/30 bg-sky-950/20';
+                let badgeClass = 'text-sky-400 bg-sky-500/15';
+                let timerColor = 'text-sky-400';
+                let statusLabel = 'NO PRAZO';
+
+                if (isExpired) {
+                    borderClass = 'border-rose-500/80 bg-rose-950/40';
+                    badgeClass = 'text-rose-300 bg-rose-500/25 animate-pulse';
+                    timerColor = 'text-rose-400';
+                    statusLabel = 'EXPIRADO';
+                } else if (isUrgent) {
+                    borderClass = 'border-rose-500/60 bg-rose-950/30';
+                    badgeClass = 'text-rose-300 bg-rose-500/20 animate-pulse';
+                    timerColor = 'text-rose-400';
+                    statusLabel = 'URGENTE < 5M';
+                } else if (isWarning) {
+                    borderClass = 'border-amber-500/60 bg-amber-950/25';
+                    badgeClass = 'text-amber-300 bg-amber-500/20';
+                    timerColor = 'text-amber-400';
+                    statusLabel = '< 10 MIN';
+                }
+
+                return `
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 p-3 rounded-xl border ${borderClass}">
+                        <div class="flex items-center justify-between sm:justify-start gap-3">
+                            <div class="flex items-center gap-2 flex-wrap">
+                                <span class="text-lg font-black text-white">${d.unit}</span>
+                                <span class="text-sm font-bold text-slate-200">${d.name}</span>
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${badgeClass}">${statusLabel}</span>
+                            </div>
+                            <span class="sm:ml-3 font-mono text-xl font-black ${timerColor}">${timerText}</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button onclick="returnFrom52AsSecond('${item.unit}')" class="flex-1 sm:flex-initial bg-amber-500 hover:bg-amber-400 active:scale-95 text-slate-950 font-bold text-xs px-3 py-2 rounded-lg transition">
+                                Voltar como 2º
+                            </button>
+                            <button onclick="remove52Expired('${item.unit}')" title="Remover" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-rose-400 transition">
+                                ✕
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // ============================================================
+        // FILA PRINCIPAL
+        // ============================================================
+        function renderQueue() {
+            const container = document.getElementById('queue-list');
+            const search = (document.getElementById('queue-search').value || '').toLowerCase().trim();
+            document.getElementById('queue-count').textContent = state.queue.length;
+
+            if (state.queue.length === 0) {
+                container.innerHTML = `<p class="text-sm text-slate-500 text-center py-8">A fila principal está vazia.</p>`;
+                return;
+            }
+
+            const filtered = state.queue
+                .map((unit, idx) => ({ unit, pos: idx + 1, driver: getDriver(unit) }))
+                .filter(item => !search || item.unit.toLowerCase().includes(search) || item.driver.name.toLowerCase().includes(search));
+
+            if (filtered.length === 0) {
+                container.innerHTML = `<p class="text-sm text-slate-500 text-center py-6">Nenhuma unidade encontrada para "${search}".</p>`;
+                return;
+            }
+
+            const encFull = state.encaixados.length >= 2;
+
+            container.innerHTML = filtered.map(item => `
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 bg-slate-950/70 border border-slate-800 hover:border-slate-700 rounded-xl p-3 transition">
+                    <div class="flex items-center gap-3 min-w-0">
+                        <span class="w-8 h-8 flex-shrink-0 rounded-lg bg-slate-800 text-amber-400 font-black text-sm flex items-center justify-center border border-slate-700">${item.pos}º</span>
+                        <div class="min-w-0">
+                            <div class="flex items-center gap-2">
+                                <span class="text-base font-black text-white">${item.driver.unit}</span>
+                                <span class="text-sm font-semibold text-slate-200 truncate">${item.driver.name}</span>
+                            </div>
+                            ${item.driver.model || item.driver.plate ? `<p class="text-[11px] text-slate-500 truncate">${item.driver.model} ${item.driver.plate ? '• ' + item.driver.plate : ''}</p>` : ''}
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-1.5">
+                        <button onclick="encaixarFromQueue('${item.unit}')" class="bg-amber-500 hover:bg-amber-400 active:scale-95 text-slate-950 font-bold text-xs px-3 py-1.5 rounded-lg transition ${encFull ? 'opacity-40 cursor-not-allowed' : ''}">
+                            Encaixar
+                        </button>
+                        <button onclick="activate52FromQueue('${item.unit}')" class="bg-sky-600/80 hover:bg-sky-500 active:scale-95 text-white font-bold text-xs px-2.5 py-1.5 rounded-lg transition">
+                            5.2
+                        </button>
+                        <button onclick="moveToEndQueue('${item.unit}')" title="Mover para o fim" class="bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold px-2.5 py-1.5 rounded-lg transition">
+                            Fim
+                        </button>
+                        <button onclick="removeFromQueue('${item.unit}')" title="Remover / Ausente" class="bg-slate-800 hover:bg-rose-600/80 text-rose-400 hover:text-white text-xs font-semibold px-2.5 py-1.5 rounded-lg transition">
+                            ✕
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function encaixarFromQueue(unit) {
+            if (state.encaixados.length >= 2) {
+                showToast('Os 2 lugares de Encaixados já estão ocupados!');
+                return;
+            }
+            state.queue = state.queue.filter(u => u !== unit);
+            state.encaixados.push({ unit, enteredAt: formatTime(new Date()) });
+            const d = getDriver(unit);
+            addLog('ENCAIXE', `${d.unit} (${d.name}) foi encaixado na vaga #${state.encaixados.length}.`);
+            showToast(`${d.unit} encaixado!`);
+            saveState();
+            renderAll();
+        }
+
+        function moveToEndQueue(unit) {
+            state.queue = state.queue.filter(u => u !== unit);
+            state.queue.push(unit);
+            const d = getDriver(unit);
+            addLog('FILA', `${d.unit} (${d.name}) foi movido para o fim da fila.`);
+            saveState();
+            renderAll();
+        }
+
+        function removeFromQueue(unit) {
+            state.queue = state.queue.filter(u => u !== unit);
+            const d = getDriver(unit);
+            addLog('AUSENTE', `${d.unit} (${d.name}) foi removido da fila (ausente).`);
+            saveState();
+            renderAll();
+        }
+
+        function openAddQueueModal() {
+            const activeUnits = new Set([
+                ...(state.t1 ? [state.t1.unit] : []),
+                ...(state.t2 ? [state.t2.unit] : []),
+                ...state.encaixados.map(e => e.unit),
+                ...state.rule52.map(r => r.unit),
+                ...state.queue
+            ]);
+
+            const available = state.drivers.filter(d => !activeUnits.has(d.unit));
+            const container = document.getElementById('add-queue-options');
+
+            if (available.length === 0) {
+                container.innerHTML = `<p class="text-xs text-slate-400 text-center py-4">Todos os motoristas cadastrados já estão ativos na operação.</p>`;
+            } else {
+                container.innerHTML = available.map(d => `
+                    <button onclick="addDriverToQueue('${d.unit}')" class="w-full flex items-center justify-between bg-slate-950 hover:bg-slate-800 border border-slate-800 p-3 rounded-xl text-left transition">
+                        <div>
+                            <span class="font-black text-white mr-2">${d.unit}</span>
+                            <span class="font-semibold text-slate-200 text-sm">${d.name}</span>
+                        </div>
+                        <span class="text-xs font-bold text-amber-400">+ Adicionar</span>
+                    </button>
+                `).join('');
+            }
+            document.getElementById('modal-add-queue').classList.remove('hidden');
+        }
+
+        function addDriverToQueue(unit) {
+            if (!state.queue.includes(unit)) {
+                state.queue.push(unit);
+                const d = getDriver(unit);
+                addLog('FILA', `${d.unit} (${d.name}) entrou no fim da fila.`);
+                showToast(`${d.unit} adicionado à fila!`);
+                saveState();
+                renderAll();
+            }
+            closeModal('modal-add-queue');
+        }
+
+        // ============================================================
+        // BANCO DE DADOS DE MOTORISTAS
+        // ============================================================
+        function renderDriversDB() {
+            const container = document.getElementById('drivers-db-list');
+            const search = (document.getElementById('driver-search').value || '').toLowerCase().trim();
+
+            const list = state.drivers.filter(d =>
+                !search ||
+                d.unit.toLowerCase().includes(search) ||
+                d.name.toLowerCase().includes(search) ||
+                (d.plate || '').toLowerCase().includes(search)
+            );
+
+            if (list.length === 0) {
+                container.innerHTML = `<p class="text-sm text-slate-500 col-span-full text-center py-6">Nenhum motorista encontrado.</p>`;
+                return;
+            }
+
+            container.innerHTML = list.map(d => `
+                <div class="bg-slate-950 border border-slate-800 rounded-xl p-3.5 flex items-center justify-between gap-2">
+                    <div class="min-w-0">
+                        <div class="flex items-center gap-2">
+                            <span class="text-base font-black text-amber-400">${d.unit}</span>
+                            <span class="text-sm font-bold text-white truncate">${d.name}</span>
+                        </div>
+                        <p class="text-[11px] text-slate-400 truncate mt-0.5">
+                            ${d.model || 'Veículo não informado'} ${d.plate ? '• ' + d.plate : ''}
+                        </p>
+                        ${d.phone ? `<p class="text-[11px] text-slate-500 mt-0.5">${d.phone}</p>` : ''}
+                    </div>
+                    <div class="flex items-center gap-1.5 flex-shrink-0">
+                        <button onclick="openDriverModal('${d.unit}')" class="bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold px-2.5 py-1.5 rounded-lg transition">Editar</button>
+                        <button onclick="deleteDriver('${d.unit}')" class="bg-slate-800 hover:bg-rose-600/80 text-rose-400 hover:text-white text-xs font-semibold px-2.5 py-1.5 rounded-lg transition">Excluir</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function openDriverModal(editUnit = null) {
+            const title = document.getElementById('modal-driver-title');
+            const origInput = document.getElementById('driver-original-unit');
+
+            if (editUnit) {
+                const d = getDriver(editUnit);
+                title.textContent = `Editar Unidade ${d.unit}`;
+                origInput.value = d.unit;
+                document.getElementById('driver-unit').value = d.unit;
+                document.getElementById('driver-name').value = d.name;
+                document.getElementById('driver-plate').value = d.plate || '';
+                document.getElementById('driver-model').value = d.model || '';
+                document.getElementById('driver-phone').value = d.phone || '';
+            } else {
+                title.textContent = 'Novo Motorista';
+                origInput.value = '';
+                document.getElementById('form-driver').reset();
+            }
+            document.getElementById('modal-driver').classList.remove('hidden');
+        }
+
+        function saveDriverForm(e) {
+            e.preventDefault();
+            const origUnit = document.getElementById('driver-original-unit').value;
+            const unit = document.getElementById('driver-unit').value.trim();
+            const name = document.getElementById('driver-name').value.trim();
+            const plate = document.getElementById('driver-plate').value.trim().toUpperCase();
+            const model = document.getElementById('driver-model').value.trim();
+            const phone = document.getElementById('driver-phone').value.trim();
+
+            if (!unit || !name) return;
+
+            if (origUnit) {
+                const idx = state.drivers.findIndex(d => d.unit === origUnit);
+                if (idx >= 0) {
+                    state.drivers[idx] = { unit, name, plate, model, phone };
+                    if (origUnit !== unit) {
+                        if (state.t1 && state.t1.unit === origUnit) state.t1.unit = unit;
+                        if (state.t2 && state.t2.unit === origUnit) state.t2.unit = unit;
+                        state.encaixados.forEach(x => { if (x.unit === origUnit) x.unit = unit; });
+                        state.rule52.forEach(x => { if (x.unit === origUnit) x.unit = unit; });
+                        state.queue = state.queue.map(u => u === origUnit ? unit : u);
+                    }
+                    showToast(`Cadastro ${unit} atualizado!`);
+                }
+         
 
