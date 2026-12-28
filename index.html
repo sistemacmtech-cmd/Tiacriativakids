@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#7c3aed">
+<title>Tia Criativa Kids — 66 lições, uma de cada livro da Bíblia</title>
+<meta name="description" content="Tia Criativa Kids: 66 lições, uma de cada livro da Bíblia, com gravura para imprimir, para tias e professoras da escolinha da igreja.">
+<meta name="application-name" content="Tia Criativa Kids">
+<meta name="apple-mobile-web-app-title" content="Tia Criativa Kids">
+<link rel="icon" type="image/png" href="BASE64_DO_ICONE_PNG">
+<link rel="apple-touch-icon" href="BASE64_DO_ICONE_PNG">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  color:#1e293b;
+  background-color:#fff7ed;
+  background-image:
+    linear-gradient(rgba(255,247,237,.78), rgba(255,247,237,.84)),
+    url("BASE64_DO_FUNDO_WEBP");
+  background-size:cover;
+  background-position:center;
+  background-attachment:fixed;
+  background-repeat:no-repeat;
+}
+header{background:linear-gradient(135deg,#7c3aed,#ec4899);color:#fff;padding:16px;text-align:center}
+header img{width:84px;height:84px;border-radius:18px;object-fit:cover;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+h1{margin:8px 0 2px;font-size:1.5rem}.sub{opacity:.92;font-size:.92rem}
+main{max-width:900px;margin:0 auto;padding:14px}
+button{border:0;border-radius:12px;padding:11px 14px;font-weight:700;cursor:pointer;font-size:.95rem}
+.install{background:#16a34a;color:#fff;width:100%;font-size:1.05rem;padding:14px;margin-bottom:12px}
+.card{background:rgba(255,255,255,.95);border:2px solid #fde68a;border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+input,select{width:100%;padding:12px;border:2px solid #e2e8f0;border-radius:12px;font-size:1rem;margin-bottom:8px;background:#fff}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1}
+.chip{background:#ede9fe;color:#5b21b6}.chip.on{background:#7c3aed;color:#fff}
+.lesson{border:2px solid #e2e8f0;border-radius:14px;padding:12px;margin-bottom:10px;background:rgba(255,255,255,.96)}
+.lesson h3{margin:4px 0;font-size:1.02rem}.meta{font-size:.82rem;color:#64748b}
+.tag{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:2px 9px;font-size:.75rem;font-weight:700;margin-right:4px}
+.tag.age{background:#dbeafe;color:#1e40af}
+.detail{display:none;margin-top:10px;line-height:1.55}.detail.open{display:block}
+.detail b{color:#7c3aed}.detail p{margin:7px 0}
+.small{font-size:.85rem;color:#475569}.actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.actions button{padding:8px 11px;font-size:.86rem}.wa{background:#22c55e;color:#fff}.print{background:#e0e7ff}.openb{background:#7c3aed;color:#fff}
+footer{text-align:center;padding:18px;color:#64748b;font-size:.85rem}
+.church-label{display:block;font-weight:800;color:#5b21b6;margin-bottom:6px}
+.privacy-wrap{text-align:center;margin:18px 0 4px}
+.privacy-link{background:none;color:#64748b;text-decoration:underline;font-size:.85rem;font-weight:600;padding:8px}
+.modal{display:none;position:fixed;inset:0;background:rgba(15,23,42,.55);z-index:50;padding:16px;overflow:auto}
+.modal.open{display:block}
+.modal-box{max-width:680px;margin:32px auto;background:#fff;border-radius:16px;padding:20px;line-height:1.6;box-shadow:0 18px 50px rgba(0,0,0,.3)}
+.modal-box h2{margin-top:0;color:#5b21b6}
+.modal-close{background:#7c3aed;color:#fff;width:100%;margin-top:12px}
+.artbox{border:2px solid #111;border-radius:14px;padding:10px;margin:10px 0;background:#fff}
+.artbox svg{width:100%;height:auto;display:block;background:#fff}
+.artcap{text-align:center;font-weight:700;margin-top:6px}
+.artbtn{background:#fef3c7}.dlbtn{background:#dcfce7}.bothbtn{background:#ede9fe}
+#printArea{display:none}
+.print-brand{display:none}
+@page{size:A4 portrait;margin:12mm}
+@media print{body{background:#fff!important}header,main,footer,.no-print{display:none!important}#printArea{display:block!important}
+.sheet{page-break-after:always;break-after:page}.sheet:last-child{page-break-after:auto;break-after:auto}
+.sheet svg{width:100%;height:auto;display:block}
+.lesson-sheet{font-size:12pt;line-height:1.55}.lesson-sheet h2{font-size:17pt}
+.print-brand{display:block;font-weight:800;color:#7c3aed;margin-bottom:4px}.print-church{display:block;font-weight:800;font-size:13pt;margin-bottom:8px}}
+</style></head><body>
+<header><img src="BASE64_DO_ICONE_PNG" alt="Ícone Tia Criativa Kids">
+<h1>Tia Criativa Kids</h1><div class="sub">66 lições, uma de cada livro da Bíblia, cada uma com gravura para colorir • Para tias e professoras da escolinha da igreja</div></header>
+<main>
+<button class="install no-print" id="btnInstall">📲 Baixar o app na tela do celular</button>
+<div class="card no-print">
+ <div class="row"><button class="chip" id="btnDia">🌟 Lição do domingo</button></div>
+ <p class="small" id="stats"></p>
+</div>
+<div class="card no-print">
+ <label class="church-label" for="igreja">Nome da igreja</label>
+ <input id="igreja" type="text" placeholder="Ex.: Igreja Batista Central" autocomplete="organization">
+ <p class="small">O nome da igreja fica salvo neste aparelho e sai no cabeçalho da lição e da gravura impressas.</p>
+ <input id="q" type="search" placeholder="Buscar por livro, palavra, tema ou personagem (ex.: Gênesis, Davi, amor)">
+ <div class="row">
+  <select id="fIdade"><option value="">Todas as idades</option><option>3-5 anos</option><option>6-8 anos</option><option>9-12 anos</option></select>
+  <select id="fCat"><option value="">Todos os testamentos</option></select>
+ </div>
+</div>
+<div id="list"></div>
+<button class="chip no-print" id="btnMore" style="width:100%">Mostrar mais lições</button>
+<div class="privacy-wrap no-print"><button class="privacy-link" id="btnPrivacidade" type="button">Termo de privacidade</button></div>
+</main>
+<div class="modal no-print" id="modalPrivacidade" role="dialog" aria-modal="true" aria-labelledby="tituloPrivacidade" hidden>
+ <div class="modal-box">
+  <h2 id="tituloPrivacidade">Termo de privacidade</h2>
+  <p>O <b>Tia Criativa Kids</b> não coleta, não envia e não vende dados pessoais. O app funciona no aparelho da usuária e não pede cadastro nem login.</p>
+  <p>O <b>nome da igreja</b>, quando preenchido, fica salvo somente neste aparelho, para sair no cabeçalho das lições e gravuras impressas. Ele pode ser apagado a qualquer momento, bastando limpar o campo. Limpar os dados do navegador ou desinstalar o app também apaga esse nome salvo.</p>
+  <p>Ao usar imprimir, baixar gravura ou WhatsApp, a usuária escolhe o que compartilhar e com quem. Nenhuma informação é enviada automaticamente pelo app.</p>
+  <p>Conteúdo de texto próprio, com histórias bíblicas recontadas em palavras simples e versículos indicados pela referência, com ideia de memorização parafraseada. Nenhuma letra de música protegida está incluída. Uso pessoal na escolinha; não redistribua, revenda ou copie o app sem autorização.</p>
+  <p><b>Autoria:</b> app criado por <b>@Carlamitertech</b>, para ministérios.</p>
+  <button class="modal-close" id="btnFecharPrivacidade" type="button">Fechar</button>
+ </div>
+</div>
+<div id="printArea" aria-hidden="true"></div>
+<footer>Tia Criativa Kids — 66 lições, uma de cada livro da Bíblia</footer>
+<script>
+const LESSONS=[{"n":1,"livro":"Gênesis","testamento":"Antigo Testamento","titulo":"Deus fez tudo com amor","idade":"6-8 anos","categoria":"Antigo Testamento","personagem":"Deus Criador","referencia":"Gênesis 1.1","objetivo":"Conhecer o livro de Gênesis, entender seu tema principal e aprender a confiar no Deus Criador.","historia":"Hoje vamos conhecer o livro de Gênesis. No começo, Deus fez o céu, a terra, a luz, as plantas, os animais e as pessoas. Tudo o que Deus fez era muito bom, e Ele cuidou de Adão e Eva no jardim. Termine mostrando às crianças que este livro nos ensina a confiar no Deus Criador, e repita a frase principal com a turma.","versiculo":"Gênesis 1.1 — ideia para memorizar, em palavras simples: “Deus fez tudo com amor.”","pergunta":"O que o livro de Gênesis nos ensina sobre confiar no Deus Criador?","atividade":"Dramatização rápida: as crianças imitam com o corpo as partes da história enquanto a tia narra de novo, parando nos momentos de surpresa.","lembrancinha":"Gravura para colorir do tema de Gênesis (impressa do app), com o nome da criança escrito pela tia.","oracao":"Obrigado, Deus, pelo livro de Gênesis. Ajuda-me a confiar no Deus Criador todos os dias. Amém!","material":"Bíblia infantil ou gravuras, folhas, lápis de cor e giz de cera.","louvor":"Cante um louvor infantil que sua igreja já conhece sobre o tema (letra não incluída no app).","busca":"gênesis deus fez tudo com amor deus criador antigo testamento confiar no deus criador gênesis 1.1"}];
+const KEY="tiacriativakids_igreja_v1"; let state={igreja:"",updated:0};
+let limit=30,onlyId=null;
+const $=id=>document.getElementById(id);
+function save(){state.updated=Date.now();try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}
+ try{const r=indexedDB.open("tiacriativakids",1);r.onupgradeneeded=()=>r.result.createObjectStore("kv");
+ r.onsuccess=()=>{const tx=r.result.transaction("kv","readwrite");tx.objectStore("kv").put(JSON.stringify(state),"igreja")}}catch(e){}
+ if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();}
+function syncIgreja(){const el=$("igreja");if(el&&el.value!==(state.igreja||""))el.value=state.igreja||""}
+function load(){let local=null;try{local=JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){}
+ if(local&&typeof local.igreja==="string")state=local;
+ syncIgreja();
+ try{const r=indexedDB.open("tiacriativakids",1);r.onupgradeneeded=()=>r.result.createObjectStore("kv");
+ r.onsuccess=()=>{const g=r.result.transaction("kv").objectStore("kv").get("igreja");
+ g.onsuccess=()=>{try{const s=JSON.parse(g.result||"null");if(s&&typeof s.igreja==="string"&&(s.updated||0)>(state.updated||0)){state=s;syncIgreja()}}catch(e){}}}}catch(e){}}
+function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
+function filtered(){const q=norm($("q").value),idade=$("fIdade").value,cat=$("fCat").value;
+ return LESSONS.filter(l=>(!onlyId||l.n===onlyId)&&(!idade||l.idade===idade)&&(!cat||l.categoria===cat)&&(!q||norm(l.busca+" "+l.titulo).includes(q)))}
+function esc(s){return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function nomeIgreja(){return (state.igreja||"").trim()}
+function printBrand(){const igreja=nomeIgreja();return `<div class="print-brand">🌱 Tia Criativa Kids — 66 lições, uma de cada livro da Bíblia</div>`+(igreja?`<div class="print-church">${esc(igreja)}</div>`:"")}
+const AW='fill="#fff" stroke="#111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"';
+const AN='fill="none" stroke="#111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"';
+function AG(x,y,s,inner){return `<g transform="translate(${x} ${y}) scale(${s})">${inner}</g>`}
+function aTree(x,y,s,fruit){let f="";if(fruit)[[-45,-95],[35,-120],[55,-60],[-15,-55],[0,-145]].forEach(p=>f+=`<circle cx="${p[0]}" cy="${p[1]}" r="15" ${AW}/>`);
+ return AG(x,y,s,`<path d="M-16 90 L-8 0 L8 0 L16 90 Z" ${AW}/><path d="M0 -10 L-55 -65 M0 -25 L55 -80" ${AN}/><circle cx="-58" cy="-92" r="52" ${AW}/><circle cx="58" cy="-92" r="52" ${AW}/><circle cx="0" cy="-135" r="62" ${AW}/>`+f)}
+function aFlower(x,y,s){let p="";for(let i=0;i<6;i++){const a=i*Math.PI/3;p+=`<ellipse cx="${Math.cos(a)*34}" cy="${-70+Math.sin(a)*34}" rx="24" ry="24" ${AW}/>`}
+ return AG(x,y,s,`<path d="M0 95 L0 -35 M0 35 Q-45 20 -55 -15 Q-18 -12 0 18 M0 55 Q45 42 55 5 Q18 8 0 38" ${AN}/>`+p+`<circle cy="-70" r="24" ${AW}/>`)}
+function artSceneInner(){return `<rect width="800" height="560" fill="#fff"/>`+aTree(280,340,1.15,1)+aFlower(520,350,1.05)}
+function artPreviewSVG(l){return `<svg viewBox="0 0 800 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gravura para colorir: ${esc(l.titulo)}">${artSceneInner()}</svg>`}
+function wrapText(t,max){const words=String(t).split(/\s+/),lines=[];let cur="";words.forEach(w=>{if((cur+" "+w).trim().length>max&&cur){lines.push(cur);cur=w}else cur=(cur+" "+w).trim()});if(cur)lines.push(cur);return lines}
+function artSheetSVG(l){const title=wrapText(l.titulo,34).slice(0,2);const verse=wrapText(l.versiculo,58).slice(0,3);const igreja=nomeIgreja(),titleY=igreja?140:118;
+ const titleSvg=title.map((t,i)=>`<text x="397" y="${titleY+i*44}" text-anchor="middle" font-family="Arial,sans-serif" font-size="40" font-weight="bold" fill="#111">${esc(t)}</text>`).join("");
+ const verseY=892+(title.length-1)*8;
+ const verseSvg=verse.map((t,i)=>`<text x="397" y="${verseY+i*32}" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#111">${esc(t)}</text>`).join("");
+ return `<svg viewBox="0 0 794 1123" xmlns="http://www.w3.org/2000/svg"><rect width="794" height="1123" fill="#fff"/><rect x="28" y="28" width="738" height="1067" fill="none" stroke="#111" stroke-width="5"/><text x="397" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#111">🌱 Tia Criativa Kids — Gravura para colorir</text>${igreja?`<text x="397" y="98" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="#111">${esc(igreja)}</text>`:""}${titleSvg}<text x="397" y="${titleY+title.length*44}" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#111">Lição ${l.n} • Livro de ${esc(l.livro)} • ${esc(l.referencia)}</text><g transform="translate(47 238) scale(0.875)">${artSceneInner()}</g>${verseSvg}<text x="70" y="1032" font-family="Arial,sans-serif" font-size="27" fill="#111">Nome: ___________________________</text><text x="520" y="1032" font-family="Arial,sans-serif" font-size="27" fill="#111">Data: ____/____/________</text></svg>`}
+function printHTML(html){const area=$("printArea");area.innerHTML=html;setTimeout(()=>window.print(),60)}
+window.imprimirGravura=n=>{const l=LESSONS[n-1];printHTML(`<div class="sheet">${artSheetSVG(l)}</div>`)};
+window.imprimirLicaoGravura=n=>{const l=LESSONS[n-1];printHTML(`<div class="sheet lesson-sheet">${printBrand()}<h2>Lição ${l.n} — ${esc(l.livro)}: ${esc(l.titulo)}</h2><p><b>Objetivo:</b> ${esc(l.objetivo)}</p><p><b>História:</b> ${esc(l.historia)}</p></div><div class="sheet">${artSheetSVG(l)}</div>`)};
+window.baixarGravura=n=>{const l=LESSONS[n-1],svg=artSheetSVG(l);const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([svg],{type:"image/svg+xml"}));a.download=`tiacriativakids-licao-${l.n}-gravura.svg`;a.click()};
+function render(){const list=filtered();$("stats").textContent=LESSONS.length+" lições • mostrando "+Math.min(limit,list.length)+" de "+list.length;
+ $("list").innerHTML=list.slice(0,limit).map(l=>`<article class="lesson" id="licao-${l.n}">${printBrand()}<span class="tag">Lição ${l.n}</span><span class="tag">📖 ${esc(l.livro)}</span><span class="tag age">${l.idade}</span><h3>${esc(l.titulo)}</h3><div class="meta">${esc(l.personagem)} • ${esc(l.referencia)}</div><div class="actions no-print"><button class="openb" onclick="toggle(${l.n})">Abrir lição</button><button class="wa" onclick="whats(${l.n})">WhatsApp</button><button class="artbtn" onclick="imprimirGravura(${l.n})">🖨️ Imprimir gravura</button><button class="dlbtn" onclick="baixarGravura(${l.n})">⬇️ Baixar gravura</button><button class="bothbtn" onclick="imprimirLicaoGravura(${l.n})">🖨️ Lição + gravura</button><button class="print" onclick="imprimir(${l.n})">Imprimir lição</button></div><div class="detail" id="det-${l.n}"><div class="artbox">${artPreviewSVG(l)}<div class="artcap">🎨 ${esc(l.titulo)} • ${esc(l.referencia)}</div></div><p><b>Objetivo:</b> ${esc(l.objetivo)}</p><p><b>História para contar:</b> ${esc(l.historia)}</p><p><b>Versículo para memorizar:</b> ${esc(l.versiculo)}</p><p><b>Pergunta para as crianças:</b> ${esc(l.pergunta)}</p><p><b>Atividade/brincadeira:</b> ${esc(l.atividade)}</p><p><b>Desenho/lembrancinha:</b> ${esc(l.lembrancinha)}</p><p><b>Louvor:</b> ${esc(l.louvor)}</p><p><b>Oração final:</b> ${esc(l.oracao)}</p><p><b>Material necessário:</b> ${esc(l.material)}</p></div></article>`).join("")||"<div class='card'>Nenhuma lição encontrada.</div>";
+ $("btnMore").style.display=list.length>limit?"block":"none"}
+window.toggle=n=>$("det-"+n).classList.toggle("open");
+window.whats=n=>{const l=LESSONS[n-1];const igreja=nomeIgreja();const t=`*🌱 Tia Criativa Kids*${igreja?"\n*"+igreja+"*":""}\n*Lição ${l.n} — ${l.livro}: ${l.titulo}*\n${l.versiculo}`;window.open("https://wa.me/?text="+encodeURIComponent(t),"_blank")};
+window.imprimir=n=>{const l=LESSONS[n-1];printHTML(`<div class="sheet lesson-sheet">${printBrand()}<h2>Lição ${l.n} — ${esc(l.livro)}: ${esc(l.titulo)}</h2><p>${esc(l.historia)}</p></div>`)};
+function showOne(n){onlyId=n;$("q").value="";$("fIdade").value="";$("fCat").value="";limit=30;render();toggle(n)}
+$("btnDia").onclick=()=>showOne(1);
+$("btnMore").onclick=()=>{limit+=30;render()};
+["q","fIdade","fCat"].forEach(id=>$(id).addEventListener("input",()=>{onlyId=null;limit=30;render()}));
+$("igreja").addEventListener("input",e=>{state.igreja=e.target.value;save()});
+const modalPrivacidade=$("modalPrivacidade");
+function fecharPrivacidade(){modalPrivacidade.classList.remove("open");modalPrivacidade.hidden=true}
+$("btnPrivacidade").onclick=()=>{modalPrivacidade.hidden=false;modalPrivacidade.classList.add("open")};
+$("btnFecharPrivacidade").onclick=fecharPrivacidade;
+[...new Set(LESSONS.map(l=>l.categoria))].forEach(c=>{const o=document.createElement("option");o.textContent=c;$("fCat").appendChild(o)});
+$("btnInstall").onclick=()=>alert("Use o menu do navegador para adicionar à tela inicial.");
+load();render();
+</script></body></html>
